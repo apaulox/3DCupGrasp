@@ -1,0 +1,10 @@
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/improved.ipynb
+!/weights/
+/weights/**
+!/weights/*.pth
+!/weights/pretrained/
+!/weights/pretrained/*.pth
