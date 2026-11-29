@@ -1,0 +1,47 @@
+{
+  "experiment_id": "cupgraph_convnext_v1",
+  "schema": "cupgraph_pipeline_v1",
+  "seed": 17,
+  "geometry": {
+    "sample_stride": 2,
+    "z_range_m": [0.025, 0.145],
+    "radius_range_m": [0.025, 0.065],
+    "surface_tolerance_m": 0.0035,
+    "xy_voxel_m": 0.002,
+    "ransac_trials": 1536,
+    "max_fit_points": 1800,
+    "min_circle_support": 24,
+    "min_angular_bins": 12,
+    "min_center_separation_m": 0.075,
+    "max_candidates": 10,
+    "body_shell_margin_m": 0.010,
+    "min_view_body_pixels": 35
+  },
+  "recognition": {
+    "backbone": "convnext_tiny_imagenet1k_v1",
+    "crop_size": 224,
+    "hidden_dim": 256,
+    "epochs": 80,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "frozen_backbone": true,
+    "feature_batch_size": 32
+  },
+  "handle": {
+    "crop_size": 224,
+    "base_channels": 16,
+    "epochs": 10,
+    "batch_size": 24,
+    "workers": 4,
+    "learning_rate": 0.0007,
+    "region_margin_m": 0.075,
+    "min_probability": 0.20,
+    "radial_clearance_m": 0.002
+  },
+  "evaluation": {"max_level": 3, "robot_workers": 2},
+  "pretrained": {
+    "url": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth",
+    "hash_prefix": "983f1562",
+    "filename": "convnext_tiny_imagenet1k_v1.pth"
+  }
+}

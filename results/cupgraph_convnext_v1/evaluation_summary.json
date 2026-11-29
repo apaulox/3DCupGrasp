@@ -1,0 +1,132 @@
+{
+  "checkpoint": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_190932_146358_train/cupgraph_convnext_v1.pth",
+  "checkpoint_sha256": "fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a",
+  "prediction_dir": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/predictions_20261124_192145_265608",
+  "prediction_summary": {
+    "by_level": [
+      {
+        "level": "L1",
+        "requests": 280,
+        "point_on_target": 277,
+        "point_on_target_rate": 0.9892857142857143,
+        "reference_pairs": 219,
+        "mean_reference_error_px": 12.38725073859406,
+        "no_pick": 1,
+        "model_errors": 0
+      },
+      {
+        "level": "L2",
+        "requests": 216,
+        "point_on_target": 214,
+        "point_on_target_rate": 0.9907407407407407,
+        "reference_pairs": 158,
+        "mean_reference_error_px": 11.816373920361013,
+        "no_pick": 0,
+        "model_errors": 0
+      },
+      {
+        "level": "L3",
+        "requests": 50,
+        "point_on_target": 48,
+        "point_on_target_rate": 0.96,
+        "reference_pairs": 0,
+        "mean_reference_error_px": null,
+        "no_pick": 0,
+        "model_errors": 0
+      }
+    ],
+    "robot_executed": false
+  },
+  "stage_diagnostics": {
+    "L1": {
+      "requests": 280,
+      "target_candidate_detected": 280,
+      "selected_candidate_is_target": 277,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 277,
+      "no_pick": 1,
+      "model_errors": 0
+    },
+    "L2": {
+      "requests": 216,
+      "target_candidate_detected": 216,
+      "selected_candidate_is_target": 214,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 214,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    "L3": {
+      "requests": 50,
+      "target_candidate_detected": 50,
+      "selected_candidate_is_target": 48,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 48,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    "ALL": {
+      "requests": 546,
+      "target_candidate_detected": 546,
+      "selected_candidate_is_target": 539,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 539,
+      "no_pick": 1,
+      "model_errors": 0
+    }
+  },
+  "picking_dir": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/predictions_20261124_192145_265608/picking_20261124_192906_653522",
+  "picking_summary": {
+    "requests": 546,
+    "by_level": {
+      "L1": {
+        "requests": 280,
+        "successes": 263,
+        "success_rate": 0.9392857142857143,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 14,
+        "no_pick": 1
+      },
+      "L2": {
+        "requests": 216,
+        "successes": 202,
+        "success_rate": 0.9351851851851852,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 12,
+        "no_pick": 0
+      },
+      "L3": {
+        "requests": 50,
+        "successes": 48,
+        "success_rate": 0.96,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 0,
+        "no_pick": 0
+      }
+    },
+    "interface_valid_requests": 546,
+    "successes": 513,
+    "prediction_seconds": 385.75676976499017,
+    "robot_seconds": 610.108875963022,
+    "robot_wall_seconds": 305.85750465599995,
+    "robot_workers": 2
+  },
+  "comparison": {
+    "baseline_sw": {
+      "successes": 281,
+      "requests": 546
+    },
+    "baseline_4view": {
+      "implementation_id": "improved_bev_v1",
+      "successes": 347,
+      "requests": 546
+    },
+    "cupgraph_convnext_v1": {
+      "successes": 513,
+      "requests": 546
+    }
+  }
+}

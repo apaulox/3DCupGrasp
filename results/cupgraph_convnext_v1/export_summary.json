@@ -1,0 +1,94 @@
+{
+  "experiment_id": "cupgraph_convnext_v1",
+  "checkpoint": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_190932_146358_train/cupgraph_convnext_v1.pth",
+  "stage_diagnostics": {
+    "L1": {
+      "requests": 280,
+      "target_candidate_detected": 280,
+      "selected_candidate_is_target": 277,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 277,
+      "no_pick": 1,
+      "model_errors": 0
+    },
+    "L2": {
+      "requests": 216,
+      "target_candidate_detected": 216,
+      "selected_candidate_is_target": 214,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 214,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    "L3": {
+      "requests": 50,
+      "target_candidate_detected": 50,
+      "selected_candidate_is_target": 48,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 48,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    "ALL": {
+      "requests": 546,
+      "target_candidate_detected": 546,
+      "selected_candidate_is_target": 539,
+      "point_on_target_body": 0,
+      "point_on_target_handle": 539,
+      "no_pick": 1,
+      "model_errors": 0
+    }
+  },
+  "comparison": {
+    "baseline_sw": {
+      "successes": 281,
+      "requests": 546
+    },
+    "baseline_4view": {
+      "implementation_id": "improved_bev_v1",
+      "successes": 347,
+      "requests": 546
+    },
+    "cupgraph_convnext_v1": {
+      "successes": 513,
+      "requests": 546
+    }
+  },
+  "picking_by_level": {
+    "L1": {
+      "requests": 280,
+      "successes": 263,
+      "success_rate": 0.9392857142857143,
+      "model_errors": 0,
+      "other_cup_lifted": 2,
+      "pick_failed": 14,
+      "no_pick": 1
+    },
+    "L2": {
+      "requests": 216,
+      "successes": 202,
+      "success_rate": 0.9351851851851852,
+      "model_errors": 0,
+      "other_cup_lifted": 2,
+      "pick_failed": 12,
+      "no_pick": 0
+    },
+    "L3": {
+      "requests": 50,
+      "successes": 48,
+      "success_rate": 0.96,
+      "model_errors": 0,
+      "other_cup_lifted": 2,
+      "pick_failed": 0,
+      "no_pick": 0
+    }
+  },
+  "archive": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/cupgraph_convnext_v1_candidate.zip",
+  "archive_sha256": "6441159d04cee364890714bc5063d12dd9630a2a4db5865c0e6bbf69da47a937",
+  "notebook": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/experiment.ipynb",
+  "validation": "passed",
+  "inference_sha256": {
+    "baseline": "09b16d5805a0d257edbec6742c919316cc29caae4fe14f5949d03519a89bbfd3",
+    "improved": "4e6d915ebe1916cb7259822d4aeff0e827f522eba9bb0981ab34b0aa6ff01969"
+  }
+}

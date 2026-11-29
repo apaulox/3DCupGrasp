@@ -1,0 +1,39 @@
+{
+  "variant": "cupgraph_convnext_v1",
+  "private_repository": "apaulox/cup-model",
+  "branch": "codex/cupgraph-v1",
+  "checkpoint": "weights/cupgraph_convnext_v1.pth",
+  "checkpoint_sha256": "fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a",
+  "checkpoint_bytes": 113480283,
+  "source_files_sha256": {
+    "experiments/cupgraph_convnext_v1/notebook.py": "9db8ad229a3e7cafb9132a1b3555baf64e53b8d747582a42833dbc21a97c47a9",
+    "experiments/cupgraph_convnext_v1/config.json": "53301678aaed940d5013982e695e9ed0e57c862281ef2a9d41bab4d889d6ec02",
+    "experiments/cupgraph_convnext_v1/train.py": "76e0b3adbe005a8533f34262a67f2c03443a9d1cd737ddd75f47258330daacb8",
+    "experiments/cupgraph_convnext_v1/requirements.txt": "556578531b97b61ef48c3d63d6fa70799934f52200ffae45e74f595c87a6c6a4",
+    "experiments/cupgraph_convnext_v1/run.py": "a863c1e168ef0dd5704944cfac1579fe7016796727a57b1fbc8c4df622488831",
+    "experiments/cupgraph_convnext_v1/installed_source_hashes.json": "6d91d528d9caa3521a2be4055ece95d644b769d301ddb539fc412cfeda0005a8",
+    "experiments/cupgraph_convnext_v1/evaluate.py": "22b9be4a2ef7b3357b664842a81d60fe4f2196bf82c7876e4338cc04be52ce2a",
+    "experiments/cupgraph_convnext_v1/verify.py": "7dbc6b3e42d733176b07a926d3545fe7349bb13d03e0dca6cc2b6ce6b94dd293",
+    "experiments/cupgraph_convnext_v1/export.py": "e99253fe8550aa832e711779394e32450b8adde45e21a133d655117711e55456",
+    "experiments/cupgraph_convnext_v1/data.py": "a68d2b81f8bc3dca013ac7cf6ff49babcb01ce05edbc2a24e56e350801e9a326",
+    "experiments/cupgraph_convnext_v1/README.md": "fdab125c68d313809d2a3e97c5bca87c0c99cebd079aa2307204e0973449b520",
+    "experiments/cupgraph_convnext_v1/inference.py": "05d9e9bcf2b0837c859d5edf8875154a21ca2d7be94e6a6b08c9098547c686c3",
+    "experiments/cupgraph_convnext_v1/existing_project_hashes.json": "44fa0218bb38abde595e6ce480296cc08c249bf3bc3ecaf87fc3ecc47e4f192d"
+  },
+  "notebook_sha256": "5bd5dd768ccf616af9d60d53454df8c956429d8a8a70bf81332963fd79ad91e7",
+  "original_remote_v1_notebook_sha256": "5bd5dd768ccf616af9d60d53454df8c956429d8a8a70bf81332963fd79ad91e7",
+  "notebook_controls": [
+    "MAX_LEVEL = 3",
+    "RUN_TRAINING = False",
+    "RUN_PREDICTION_EVALUATION = False",
+    "RUN_ROBOT_EVALUATION = False"
+  ],
+  "existing_lfs_weights_reused": {
+    "weights/cupgraph_convnext_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a\nsize 113480283\n",
+    "weights/baseline.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:e52ecc0f2ff0497d37759336b148cf2040058d137abb2d2c4e7055a9e072ce03\nsize 552269\n",
+    "weights/improved_bev_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:c123599297c3c191c3d607d62c119d3f54714274bd0bc017fcf097f11d9b9510\nsize 3955857\n",
+    "weights/pretrained/convnext_tiny_imagenet1k_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d\nsize 114419221\n"
+  },
+  "authoritative_source_modified": false,
+  "publication_date_kst": "2026-11-30"
+}

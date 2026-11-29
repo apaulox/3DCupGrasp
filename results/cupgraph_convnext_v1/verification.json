@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "calibration_roundtrip_max_px": 5.684341886080802e-14,
+    "synthetic_distinct_cup_centers": 3,
+    "public_input_contract_and_exact_depth": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        470,
+        359
+      ],
+      "world_xyz_m": [
+        0.453461006704094,
+        -0.31959903517830046,
+        0.058768441294511864
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999605417251587,
+      "pattern_probability": 0.9602442383766174,
+      "color_probability": 0.9996836185455322
+    },
+    "missing_view_rejected": true,
+    "invalid_depth_no_pick": true,
+    "isolated_cpu_offline": {
+      "prediction": {
+        "status": "PICK",
+        "selected_view": "sw",
+        "pixel_uv": [
+          470,
+          359
+        ],
+        "world_xyz_m": [
+          0.453461006704094,
+          -0.31959903517830046,
+          0.058768441294511864
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999605417251587,
+        "pattern_probability": 0.9602639079093933,
+        "color_probability": 0.9996836185455322
+      },
+      "network_calls": 0
+    }
+  },
+  "checkpoint": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_convnext_v1/runs/20261124_190932_146358_train/cupgraph_convnext_v1.pth",
+  "passed": true
+}

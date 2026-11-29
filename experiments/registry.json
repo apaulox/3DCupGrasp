@@ -1,0 +1,57 @@
+{
+  "schema": "cafe_experiment_registry_v1",
+  "experiments": {
+    "baseline_sw": {
+      "role": "provided comparison reference",
+      "notebook": "baseline.ipynb",
+      "checkpoint": "weights/baseline.pth",
+      "successes": 281,
+      "requests": 546,
+      "prediction_dir": "runs/baseline_20261121_155624_352532/predictions_20261121_155626_517385"
+    },
+    "baseline_4view": {
+      "implementation_id": "improved_bev_v1",
+      "role": "previous four-view experiment, preserved",
+      "notebook": "backups/submission_notebook_20261124_211802_063807/improved.ipynb",
+      "checkpoint": "weights/improved_bev_v1.pth",
+      "successes": 347,
+      "requests": 546,
+      "run": "runs/improved_bev_v1_20261124_122656"
+    },
+    "cupgraph_convnext_v1": {
+      "role": "explicit cup-instance association and multiview recognition experiment",
+      "directory": "experiments/cupgraph_convnext_v1",
+      "entrypoint": "run.py",
+      "status": "robot_evaluated",
+      "latest_run": "experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all",
+      "checkpoint": "experiments/cupgraph_convnext_v1/runs/20261124_190932_146358_train/cupgraph_convnext_v1.pth",
+      "successes": 513,
+      "requests": 546,
+      "notebook": "experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/experiment.ipynb",
+      "candidate_zip": "experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/cupgraph_convnext_v1_candidate.zip",
+      "promoted_to_default": true,
+      "submission_notebook": "backups/before_graspcritic_v2_20261129_133131_278222/verified_restoration/submission/improved.ipynb",
+      "submission_checkpoint": "weights/cupgraph_convnext_v1.pth",
+      "submission_review": "runs/submission_notebook_review_20261124_212739_564159",
+      "submission_candidate_zip": "runs/submission_notebook_review_20261124_212739_564159/cupgraph_submission_candidate.zip"
+    },
+    "cupgraph_graspcritic_v2": {
+      "directory": "experiments/cupgraph_graspcritic_v2",
+      "role": "TRAIN-outcome grasp ranking; recognition and segmentation frozen",
+      "checkpoint": "experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/cupgraph_graspcritic_v2.pth",
+      "latest_run": "experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306",
+      "status": "robot_evaluated",
+      "successes": 517,
+      "requests": 546,
+      "promoted_to_default": false,
+      "eligible_for_promotion": true,
+      "rollback_checkpoint": "/home/huskypaul/projects/caferobotproject/backups/before_graspcritic_v2_20261129_133131_278222",
+      "notebook": "experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/experiment.ipynb",
+      "candidate_zip": "experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/cupgraph_graspcritic_v2_candidate.zip",
+      "export_validation": "passed",
+      "submission_notebook": "improved.ipynb",
+      "submission_checkpoint": "weights/cupgraph_graspcritic_v2.pth"
+    }
+  },
+  "active_experiment": "cupgraph_convnext_v1"
+}

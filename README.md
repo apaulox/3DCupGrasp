@@ -1,77 +1,51 @@
-# Cup Model — CupGraph + ConvNeXt v1
+# CupGraph V1 — four-view cup picking
 
-네 시점(SW, SE, NE, NW)의 RGB-D 관측으로 요청한 컵을 구분하고 손잡이 집기점을 예측하는 모델입니다. 최신 모델의 코드와 학습 과정은 `improved.ipynb`에 들어 있습니다.
+비공개 모델 저장소입니다. 기존 V1 파일을 재사용하면서 두 버전을 Git 브랜치로 구분합니다.
 
-## 포함 파일
+| 버전 | 브랜치 | 고정 VAL 로봇 성공률 | 변경 범위 |
+| --- | --- | --- | --- |
+| [V1](https://github.com/apaulox/cup-model/tree/codex/cupgraph-v1) | `codex/cupgraph-v1` | 513/546 · 93.96% | 월드 좌표 컵 대응 + ConvNeXt 인식 + HandleNet |
+| [V2](https://github.com/apaulox/cup-model/tree/codex/cupgraph-v2) | `codex/cupgraph-v2` | 517/546 · 94.69% | 다양한 손잡이 후보 + TRAIN 결과로 학습한 GraspCritic |
 
-| 파일 | 용도 |
-| --- | --- |
-| `improved.ipynb` | 최신 CupGraph 모델, 학습, 독립 추론, 시각화 및 평가 코드 |
-| `weights/cupgraph_convnext_v1.pth` | 노트북이 기본으로 불러오는 최신 학습 가중치 |
-| `weights/baseline.pth` | 제공된 SW baseline 가중치 |
-| `weights/improved_bev_v1.pth` | 이전 four-view BEV 실험 가중치 |
-| `weights/pretrained/convnext_tiny_imagenet1k_v1.pth` | 학습 초기화용 ImageNet ConvNeXt-Tiny 가중치 |
+현재 브랜치의 노트북/제출 설정은 **V1**입니다. `main`은 기존 V1 노트북을 유지합니다. 기존 V1 가중치와 사전학습 가중치는 같은 Git LFS 객체를 재사용합니다.
 
-데이터셋과 강의 공용 코드(`common/`, `robot/`, `robot_world/`), 실행 로그는 포함하지 않습니다. 데이터셋 이미지가 포함된 노트북 실행 출력도 비웠으며 셀의 소스 코드는 원본과 동일합니다. 이 저장소는 요청한 노트북·README·가중치 보관용이며 강의 최종 제출 ZIP 전체 구성과는 다릅니다.
+## 구조
 
-## 받기
+네 시점 SW/SE/NE/NW RGB-D → 공통 월드 좌표 → 원형 컵 인스턴스와 시점 대응 → 컵별 ConvNeXt 특징 통합 → 요청 색/무늬로 컵 선택 → HandleNet 손잡이 분할 → 집기점 선택 → 공용 제어기.
 
-가중치는 Git LFS로 관리합니다. Git과 Git LFS를 설치한 뒤 실행하세요.
+V2는 V1의 인식·분할 가중치를 고정합니다. 각 시점에서 최대 8개, 전체 최대 32개 표면 후보를 생성하고 51개 공개 입력 특징으로 ExtraTrees 128개 트리의 성공 점수를 계산합니다. 기존 후보 점수 ≥0.9, 최고 후보 점수 <0.9, 또는 개선 폭 <0.1이면 기존 후보를 유지합니다. TRAIN 후보 동작 10,043개로 학습했으며 VAL 사후 진단은 학습에 사용하지 않았습니다. 추론 중에는 시뮬레이터나 GT를 조회하지 않습니다.
+
+## 파일
+
+- `improved.ipynb`: 해당 버전의 설명·학습·추론·시각화·평가. `cafe.inference` 태그 셀은 독립 추론 정의입니다.
+- `experiments/cupgraph_convnext_v1/`: 사람이 읽고 수정할 수 있는 원본 Python 소스와 설정.
+- `weights/cupgraph_convnext_v1.pth`: 현재 버전의 체크포인트. 추론에 필요한 backbone도 포함합니다.
+- `results/`: 완료된 평가/검증 기록. 새 학습이나 전체 평가는 이번 업로드에서 실행하지 않았습니다.
+- `MODEL_MANIFEST.json`: 버전·체크포인트 SHA-256·원본 소스 SHA-256·노트북 스위치.
+- `submission.json`, `baseline.ipynb`, `requirements.txt`: 제출 형식 및 실행 준비 파일.
+
+## 받기와 실행
+
+Git LFS가 설치된 환경에서 받으세요.
 
 ```bash
 git lfs install
-git clone https://github.com/apaulox/cup-model.git
+git clone --branch codex/cupgraph-v1 https://github.com/apaulox/cup-model.git
 cd cup-model
 git lfs pull
+python -m pip install -r requirements.txt
 ```
 
-## 실행
+강의 제공 프로젝트의 `dataset/` 또는 `dataset.zip`, `common/`, `robot/`, `robot_world/`가 별도로 필요합니다. 이 저장소에는 원본 데이터, 공용 제어기, 캐시, 개인 키, 노트북 이미지 출력, 대규모 학습 중간 산출물을 넣지 않았습니다.
 
-Python 3.11에서 확인한 패키지 범위는 다음과 같습니다. 별도 환경에 설치할 경우:
+Jupyter에서 `improved.ipynb`를 위에서부터 실행합니다. 현재 실제 코드 스위치는 `MAX_LEVEL=3; RUN_TRAINING=False; RUN_PREDICTION_EVALUATION=False; RUN_ROBOT_EVALUATION=False`입니다.
+Run All은 가중치 재사용과 한 요청 시각화까지만 실행합니다.
+MAX_LEVEL 1/2/3은 각각 L1 / L1+L2 / L1+L2+L3 범위입니다. 재학습 결과를 사용할 때는 CHECKPOINT_PATH를 새 파일로 지정해야 합니다.
 
-```bash
-python -m pip install "numpy>=1.26,<2" "Pillow>=9.1" "torch>=2.9,<2.10" "torchvision>=0.24,<0.25" "pandas>=2.0" "pybullet>=3.2" "tqdm>=4.66,<5" "matplotlib>=3.6" "imageio>=2.25" "wandb>=0.19,<1" jupyterlab
-```
+노트북의 일부 설명문·기록에는 이전 기본값과 원래 WSL 경로가 남아 있습니다. 실제 실행은 코드 스위치와 체크포인트를 기준으로 하고, 원래 경로는 완료된 실험의 provenance로 읽으세요. `pipeline.py`/`finalize.py`는 원래 실험의 경로와 활성화 작업을 담은 기록용 조율 코드입니다. 다른 환경에서는 노트북 또는 새 run을 지정하는 단계별 명령을 사용하세요.
 
-강의에서 제공한 기존 프로젝트 폴더에 `improved.ipynb`와 `weights/`를 배치하고 Jupyter에서 노트북을 엽니다. `dataset/` 또는 `dataset.zip` 및 공용 코드가 별도로 필요합니다. 첫 설정 셀의 `PROJECT_DIR`, `DATA_DIR`, `SAVE_PATH`를 환경에 맞게 확인하세요.
+## 검증 결과와 한계
 
-기본 설정은 저장된 체크포인트로 VAL 한 요청을 추론합니다. 학습(`RUN_TRAINING`), 전체 VAL 추론(`RUN_PREDICTION_EVALUATION`), 로봇 평가(`RUN_ROBOT_EVALUATION`)는 모두 꺼져 있습니다. 최신 체크포인트에는 추론에 필요한 backbone이 포함되어 있어 별도 가중치 다운로드나 로그인이 필요하지 않습니다.
+현재 버전: **513/546**. V2는 V1 대비 4건 개선, 새 실패 0건입니다. 개선된 4개 요청은 동일한 depth/캘리브레이션 배치를 공유합니다. V2 잔여 실패는 잘못된 컵 6, 가짜 컵 후보로 NO_PICK 1, 집기 실패 22입니다. 사후 후보 실행으로 집기 실패 22건 중 16건에서 성공 후보가 확인됐지만, 이는 별도 개선 모델의 성공률이 아닙니다.
 
-데이터 로더 없이 모델을 사용하는 경우, 저장소 루트에서 노트북의 `cafe.inference` 태그 셀만 순서대로 실행할 수 있습니다:
-
-```python
-import json
-from pathlib import Path
-
-notebook = json.loads(Path("improved.ipynb").read_text(encoding="utf-8"))
-namespace = {}
-for cell in notebook["cells"]:
-    if cell["cell_type"] == "code" and "cafe.inference" in cell.get("metadata", {}).get("tags", []):
-        exec("".join(cell["source"]), namespace)
-
-predictor = namespace["Predictor"]("weights/cupgraph_convnext_v1.pth", device="cpu")
-# prediction = predictor.predict(observations, request)
-```
-
-`observations`는 네 시점별 `rgb`와 `geometry`(`depth_m`, `depth_valid`, `K`, `camera_to_world`)를 포함합니다. `request`는 요청의 `text`, `color`, `pattern`만 포함합니다. 출력은 `PICK`과 선택 시점·월드 좌표(선택적으로 픽셀 좌표), 또는 이유가 있는 `NO_PICK`입니다. GT mask/parts/reference/visibility나 데이터셋 ID는 추론 입력으로 사용하지 않습니다.
-
-## 저장된 검증 결과
-
-2026-11-24까지 완료된 동일 고정 VAL 546개와 공용 로봇 제어기 평가 기록입니다. 이번 업로드를 위해 학습이나 전체 평가를 다시 실행하지 않았습니다.
-
-| 모델 | 성공 / 요청 | 성공률 |
-| --- | ---: | ---: |
-| SW baseline | 281 / 546 | 51.47% |
-| 이전 four-view BEV v1 | 347 / 546 | 63.55% |
-| CupGraph + ConvNeXt v1 | 513 / 546 | 93.96% |
-
-CupGraph는 월드 좌표의 원형 컵 후보를 여러 시점에 대응하고, 고정 ConvNeXt 특징과 학습된 인식 head로 컵을 선택한 뒤 별도 손잡이 분할 모델을 적용합니다. 단계별 학습 파이프라인이며 원형 직립 컵 가정, 가림, 깊이·교정 오차와 집기 물리의 한계가 있습니다. 위 결과는 고정 VAL 측정치입니다.
-
-## 가중치 SHA-256
-
-```text
-e52ecc0f2ff0497d37759336b148cf2040058d137abb2d2c4e7055a9e072ce03  weights/baseline.pth
-fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a  weights/cupgraph_convnext_v1.pth
-c123599297c3c191c3d607d62c119d3f54714274bd0bc017fcf097f11d9b9510  weights/improved_bev_v1.pth
-983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d  weights/pretrained/convnext_tiny_imagenet1k_v1.pth
-```
+원형 직립 컵 가정, 깊이/교정 오차, 무늬 오분류 및 집기 실행 가능성의 한계가 있습니다. NO_PICK과 오류도 성공률 분모에 포함합니다. 공용 제어기와 고정 TRAIN/VAL split은 변경하지 않았습니다.
