@@ -1,0 +1,32 @@
+{
+  "experiment_id": "cupgraph_graspcritic_v2",
+  "seed": 29,
+  "base_checkpoint": "weights/cupgraph_convnext_v1.pth",
+  "per_view_candidates": 8,
+  "min_candidate_separation_m": 0.004,
+  "robot_workers": 8,
+  "train_group_holdout_fraction": 0.2,
+  "max_level": 3,
+  "scope": "Only diverse handle-candidate generation and TRAIN-outcome grasp ranking; cup recognition and segmentation frozen.",
+  "selection_calibration_grid": {
+    "margin": [
+      0,
+      0.05,
+      0.1,
+      0.15,
+      0.25
+    ],
+    "min_probability": [
+      0,
+      0.65,
+      0.8,
+      0.9
+    ],
+    "legacy_safe_probability": [
+      0.9,
+      0.97,
+      1.01
+    ]
+  },
+  "selection_policy": "Choose conservative thresholds using held-out TRAIN physical groups; never VAL labels."
+}

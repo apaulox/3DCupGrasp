@@ -29,7 +29,7 @@
       "requests": 546,
       "notebook": "experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/experiment.ipynb",
       "candidate_zip": "experiments/cupgraph_convnext_v1/runs/20261124_192136_918137_all/cupgraph_convnext_v1_candidate.zip",
-      "promoted_to_default": true,
+      "promoted_to_default": false,
       "submission_notebook": "backups/before_graspcritic_v2_20261129_133131_278222/verified_restoration/submission/improved.ipynb",
       "submission_checkpoint": "weights/cupgraph_convnext_v1.pth",
       "submission_review": "runs/submission_notebook_review_20261124_212739_564159",
@@ -43,7 +43,7 @@
       "status": "robot_evaluated",
       "successes": 517,
       "requests": 546,
-      "promoted_to_default": false,
+      "promoted_to_default": true,
       "eligible_for_promotion": true,
       "rollback_checkpoint": "/home/huskypaul/projects/caferobotproject/backups/before_graspcritic_v2_20261129_133131_278222",
       "notebook": "experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/experiment.ipynb",
@@ -53,5 +53,5 @@
       "submission_checkpoint": "weights/cupgraph_graspcritic_v2.pth"
     }
   },
-  "active_experiment": "cupgraph_convnext_v1"
+  "active_experiment": "cupgraph_graspcritic_v2"
 }

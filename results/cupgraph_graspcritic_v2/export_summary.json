@@ -1,0 +1,17 @@
+{
+  "archive": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/cupgraph_graspcritic_v2_candidate.zip",
+  "archive_sha256": "8c83b9435d394c43f0bceae490052c4980396809446abdfca8dd645fd2472581",
+  "notebook": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/experiment.ipynb",
+  "submission_validation": "passed",
+  "inference_sha256": {
+    "baseline": "09b16d5805a0d257edbec6742c919316cc29caae4fe14f5949d03519a89bbfd3",
+    "improved": "ebaa2614e1e16949e54a4196706dda5b621d5d6d185320a9490e9fd431c4b6bf"
+  },
+  "active_model_preserved": false,
+  "backup": "/home/huskypaul/projects/caferobotproject/backups/before_graspcritic_v2_20261129_133131_278222",
+  "non_output_protected_changes": [],
+  "notebook_source_preserved": true,
+  "previous_model_checkpoint_preserved": true,
+  "activated": true,
+  "notebook_executed_code_cells": 23
+}

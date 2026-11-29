@@ -1,0 +1,87 @@
+{
+  "prediction_dir": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/predictions_20261129_141447_934715",
+  "picking_dir": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/predictions_20261129_141447_934715/picking_20261129_142214_494301",
+  "checkpoint": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/cupgraph_graspcritic_v2.pth",
+  "checkpoint_sha256": "fe3fee9d3fa5d23ebba22ea8e2cfddb596c515f18bc8a724505c538299a86a99",
+  "picking_summary": {
+    "requests": 546,
+    "by_level": {
+      "L1": {
+        "requests": 280,
+        "successes": 265,
+        "success_rate": 0.9464285714285714,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 12,
+        "no_pick": 1
+      },
+      "L2": {
+        "requests": 216,
+        "successes": 204,
+        "success_rate": 0.9444444444444444,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 10,
+        "no_pick": 0
+      },
+      "L3": {
+        "requests": 50,
+        "successes": 48,
+        "success_rate": 0.96,
+        "model_errors": 0,
+        "other_cup_lifted": 2,
+        "pick_failed": 0,
+        "no_pick": 0
+      }
+    },
+    "interface_valid_requests": 546,
+    "successes": 517,
+    "prediction_seconds": 461.6405054710067,
+    "robot_seconds": 747.3534710889999,
+    "robot_wall_seconds": 96.47910618100013,
+    "robot_workers": 8
+  },
+  "comparison": [
+    {
+      "level": "L1",
+      "requests": 280,
+      "v1_successes": 263,
+      "v2_successes": 265,
+      "gains": 2,
+      "regressions": 0,
+      "prediction_changes": 30
+    },
+    {
+      "level": "L2",
+      "requests": 216,
+      "v1_successes": 202,
+      "v2_successes": 204,
+      "gains": 2,
+      "regressions": 0,
+      "prediction_changes": 21
+    },
+    {
+      "level": "L3",
+      "requests": 50,
+      "v1_successes": 48,
+      "v2_successes": 48,
+      "gains": 0,
+      "regressions": 0,
+      "prediction_changes": 6
+    },
+    {
+      "level": "ALL",
+      "requests": 546,
+      "v1_successes": 513,
+      "v2_successes": 517,
+      "gains": 4,
+      "regressions": 0,
+      "prediction_changes": 57
+    }
+  ],
+  "eligible_for_promotion": true,
+  "active_submission_modified": true,
+  "val_used_for_training": false,
+  "cup_selection_changes": 0,
+  "activation_manifest": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/activation.json"
+}

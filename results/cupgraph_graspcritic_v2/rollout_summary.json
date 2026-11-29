@@ -1,0 +1,9 @@
+{
+  "train_groups": 374,
+  "robot_episodes": 10043,
+  "legacy_success_groups": 362,
+  "any_success_groups": 371,
+  "groups_with_new_success_candidate": 9,
+  "elapsed_seconds": 1863.343676001,
+  "not_a_val_performance_score": true
+}

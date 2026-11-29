@@ -8,3 +8,9 @@ tqdm>=4.66,<5
 matplotlib>=3.6
 imageio>=2.25
 wandb>=0.19,<1
+
+# Optional critic training dependencies; standalone inference does not import these.
+scikit-learn==1.5.2
+scipy==1.14.1
+joblib==1.4.2
+threadpoolctl==3.5.0

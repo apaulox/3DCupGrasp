@@ -1,0 +1,2359 @@
+[
+  {
+    "sample_id": "scene030/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the blue cup with a flower pattern.",
+      "color": "blue",
+      "pattern": "flower"
+    },
+    "category": "color_conflict_selection",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "black/flower",
+    "selected_nearest_real_center_error_mm": 0.5742616262822484,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_02",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        46,
+        241
+      ],
+      "world_xyz_m": [
+        0.29335652241666577,
+        0.230811991138263,
+        0.07410747522470984
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9996161460876465,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9192708134651184,
+      "legacy_handle_score": 0.7208671569824219,
+      "pattern_probability": 0.959882378578186,
+      "color_probability": 0.00019911056733690202
+    },
+    "max_rise_mm": 0.00013158459371415132,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9192708134651184,
+    "chosen_probability": 0.9192708134651184,
+    "maximum_pool_probability": 0.9593750238418579,
+    "candidate_count": 24,
+    "physics_group": "ad9c7a54ab211bd09ff4a1592ab3a763e1788506c4e0c98822df281d52143f84",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 3.9210957766044885e-05,
+    "target_requested_color_probability": 0.9986143112182617,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.0001911227300297469,
+    "target_request_score": 3.915662455256097e-05,
+    "target_view_requested_pattern_probability": [
+      0.007659355644136667,
+      3.232806557207368e-05,
+      0.00020602722361218184,
+      0.0008459310047328472
+    ],
+    "target_view_weights": [
+      0.5475362539291382,
+      0.07616981863975525,
+      0.1307116001844406,
+      0.24558228254318237
+    ]
+  },
+  {
+    "sample_id": "scene067/request04",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999484419822693,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.9811861515045166,
+      "pattern_probability": 0.0021982265170663595,
+      "color_probability": 0.9844937324523926
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.0021982265170663595,
+    "target_requested_color_probability": 0.9844937324523926,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.0021641403436660767,
+    "target_request_score": 0.0021641403436660767,
+    "target_view_requested_pattern_probability": [
+      0.06479966640472412,
+      0.1155947744846344,
+      0.0678870901465416,
+      0.8446890115737915
+    ],
+    "target_view_weights": [
+      0.9399334192276001,
+      0.009835969656705856,
+      0.02348918281495571,
+      0.0267413891851902
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene152/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the plain white cup.",
+      "color": "white",
+      "pattern": "plain"
+    },
+    "category": "overconfident_legacy_lock",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "white/plain",
+    "selected_nearest_real_center_error_mm": 0.4518833652554383,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        110,
+        276
+      ],
+      "world_xyz_m": [
+        0.3104664316518623,
+        0.09390540789049451,
+        0.058872297746268065
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9999390840530396,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9070925116539001,
+      "legacy_handle_score": 0.9999036192893982,
+      "pattern_probability": 0.9999771118164062,
+      "color_probability": 0.9995014667510986
+    },
+    "max_rise_mm": 5.183149827097798,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9070925116539001,
+    "chosen_probability": 0.9070925116539001,
+    "maximum_pool_probability": 0.9770371913909912,
+    "candidate_count": 24,
+    "physics_group": "ddbd3eb1cc2e636f4de44b411999304e2240a04ef00ffbb5dc30bc163573ab07",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9999771118164062,
+    "target_requested_color_probability": 0.9995014667510986,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9994785785675049,
+    "target_request_score": 0.9994785785675049,
+    "target_view_requested_pattern_probability": [
+      0.9975727200508118,
+      0.9266708493232727,
+      0.9544457197189331,
+      0.9775524139404297
+    ],
+    "target_view_weights": [
+      0.12441091239452362,
+      0.3806386888027191,
+      0.17174670100212097,
+      0.3232037127017975
+    ],
+    "oracle_successful_candidates": 16,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.9770371913909912,
+    "successful_candidate_examples": [
+      {
+        "key": "b5151a1116ef9ddbc5a33f772bb880de72afa123cc11357c8e3310d454ce232f",
+        "candidate_index": 1,
+        "view": "sw",
+        "pixel_uv": [
+          114,
+          285
+        ],
+        "predicted_probability": 0.9223316311836243,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "56b5d741e37b826570a3f6e1c5c5e9dd2eea88d3e3f5dfbc3f42cadff5939803",
+        "candidate_index": 4,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          251
+        ],
+        "predicted_probability": 0.8328412771224976,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "5e426ffdac246f933dc749d8c90824d3e7c08b43fa584173c167637cdbeeafff",
+        "candidate_index": 5,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          262
+        ],
+        "predicted_probability": 0.8588290214538574,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "c0b96ac828b03105e4263fb86198c7caa93a2c02caed4f67433ffb04b8ff762f",
+        "candidate_index": 6,
+        "view": "sw",
+        "pixel_uv": [
+          118,
+          294
+        ],
+        "predicted_probability": 0.9364467859268188,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "7c0307496fe7adfc8e288e01b126776bfd37543d668ae15b5833df1cefd39e0f",
+        "candidate_index": 7,
+        "view": "sw",
+        "pixel_uv": [
+          125,
+          249
+        ],
+        "predicted_probability": 0.918749988079071,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene212/request04",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the white cup with a leaf pattern.",
+      "color": "white",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "white/leaf",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999476671218872,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.9811859130859375,
+      "pattern_probability": 0.07612013071775436,
+      "color_probability": 0.99996018409729
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.07612013071775436,
+    "target_requested_color_probability": 0.99996018409729,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.07611709833145142,
+    "target_request_score": 0.07611709833145142,
+    "target_view_requested_pattern_probability": [
+      0.19238723814487457,
+      0.0885087326169014,
+      0.04091767594218254,
+      0.18712617456912994
+    ],
+    "target_view_weights": [
+      0.9872220158576965,
+      0.0017461893148720264,
+      0.0022299527190625668,
+      0.00880186166614294
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene224/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with stripes.",
+      "color": "yellow",
+      "pattern": "stripes"
+    },
+    "category": "overconfident_legacy_lock",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/stripes",
+    "selected_nearest_real_center_error_mm": 0.4518833652554383,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        110,
+        276
+      ],
+      "world_xyz_m": [
+        0.3104664316518623,
+        0.09390540789049451,
+        0.058872297746268065
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9999322891235352,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9070925116539001,
+      "legacy_handle_score": 0.9998935461044312,
+      "pattern_probability": 0.9999773502349854,
+      "color_probability": 0.9934564232826233
+    },
+    "max_rise_mm": 5.183149827097798,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9070925116539001,
+    "chosen_probability": 0.9070925116539001,
+    "maximum_pool_probability": 0.9770371913909912,
+    "candidate_count": 24,
+    "physics_group": "ddbd3eb1cc2e636f4de44b411999304e2240a04ef00ffbb5dc30bc163573ab07",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9999773502349854,
+    "target_requested_color_probability": 0.9934564232826233,
+    "target_pattern_argmax": "stripes",
+    "selected_request_score": 0.9934338927268982,
+    "target_request_score": 0.9934338927268982,
+    "target_view_requested_pattern_probability": [
+      0.9630438685417175,
+      0.9990144968032837,
+      0.9983574748039246,
+      0.9525997638702393
+    ],
+    "target_view_weights": [
+      0.2078753262758255,
+      0.5605530738830566,
+      0.20371007919311523,
+      0.0278615802526474
+    ],
+    "oracle_successful_candidates": 16,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.9770371913909912,
+    "successful_candidate_examples": [
+      {
+        "key": "b5151a1116ef9ddbc5a33f772bb880de72afa123cc11357c8e3310d454ce232f",
+        "candidate_index": 1,
+        "view": "sw",
+        "pixel_uv": [
+          114,
+          285
+        ],
+        "predicted_probability": 0.9223316311836243,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "56b5d741e37b826570a3f6e1c5c5e9dd2eea88d3e3f5dfbc3f42cadff5939803",
+        "candidate_index": 4,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          251
+        ],
+        "predicted_probability": 0.8328412771224976,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "5e426ffdac246f933dc749d8c90824d3e7c08b43fa584173c167637cdbeeafff",
+        "candidate_index": 5,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          262
+        ],
+        "predicted_probability": 0.8588290214538574,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "c0b96ac828b03105e4263fb86198c7caa93a2c02caed4f67433ffb04b8ff762f",
+        "candidate_index": 6,
+        "view": "sw",
+        "pixel_uv": [
+          118,
+          294
+        ],
+        "predicted_probability": 0.9364467859268188,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "7c0307496fe7adfc8e288e01b126776bfd37543d668ae15b5833df1cefd39e0f",
+        "candidate_index": 7,
+        "view": "sw",
+        "pixel_uv": [
+          125,
+          249
+        ],
+        "predicted_probability": 0.918749988079071,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene240/request02",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the blue cup with a leaf pattern.",
+      "color": "blue",
+      "pattern": "leaf"
+    },
+    "category": "spurious_geometry_candidate",
+    "outcome": "no_pick",
+    "selected_actual_attributes": "blue/leaf",
+    "selected_nearest_real_center_error_mm": 76.46360840171982,
+    "selected_candidate": "cup_02",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": null,
+    "prediction": {
+      "status": "NO_PICK",
+      "reason": "Selected cup has no valid handle surface candidate"
+    },
+    "max_rise_mm": 8.8854149191131e-05,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": null,
+    "chosen_probability": null,
+    "maximum_pool_probability": 0,
+    "candidate_count": 0,
+    "physics_group": "93551a93eae162e7cd5e0e230ccc2147e134fa6f60f0f9a1cefb19e606b3212e",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.30574890971183777,
+    "target_requested_color_probability": 0.999190628528595,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.3697718381881714,
+    "target_request_score": 0.30550143122673035,
+    "target_view_requested_pattern_probability": [
+      0.8941760659217834,
+      0.022798357531428337,
+      0.027316229417920113,
+      0.5744489431381226
+    ],
+    "target_view_weights": [
+      0.34483733773231506,
+      0.005117688328027725,
+      0.00772141944617033,
+      0.6423235535621643
+    ]
+  },
+  {
+    "sample_id": "scene251/request05",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9998108148574829,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7191290855407715,
+      "pattern_probability": 0.9948076605796814,
+      "color_probability": 0.9622727632522583
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9948076605796814,
+    "target_requested_color_probability": 0.9622727632522583,
+    "target_pattern_argmax": "leaf",
+    "selected_request_score": 0.9572763442993164,
+    "target_request_score": 0.9572763442993164,
+    "target_view_requested_pattern_probability": [
+      0.755707859992981,
+      0.019767601042985916,
+      0.1918528527021408,
+      0.029669318348169327
+    ],
+    "target_view_weights": [
+      0.989234447479248,
+      0.0002625419292598963,
+      0.010423441417515278,
+      7.950919825816527e-05
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.23046875,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.23046875,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene355/request04",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999480843544006,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.9811854958534241,
+      "pattern_probability": 0.0004989830777049065,
+      "color_probability": 0.9606654047966003
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.0004989830777049065,
+    "target_requested_color_probability": 0.9606654047966003,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.0004793557745870203,
+    "target_request_score": 0.0004793557745870203,
+    "target_view_requested_pattern_probability": [
+      0.022236932069063187,
+      0.08887536823749542,
+      0.09214729815721512,
+      0.7850986123085022
+    ],
+    "target_view_weights": [
+      0.9600467085838318,
+      0.0058904425241053104,
+      0.015053223818540573,
+      0.01900961436331272
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene360/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with stripes.",
+      "color": "yellow",
+      "pattern": "stripes"
+    },
+    "category": "overconfident_legacy_lock",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/stripes",
+    "selected_nearest_real_center_error_mm": 0.4518833652554383,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        110,
+        276
+      ],
+      "world_xyz_m": [
+        0.3104664316518623,
+        0.09390540789049451,
+        0.058872297746268065
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9999322891235352,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9070925116539001,
+      "legacy_handle_score": 0.999893844127655,
+      "pattern_probability": 0.9999569654464722,
+      "color_probability": 0.999046266078949
+    },
+    "max_rise_mm": 5.183149827097798,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9070925116539001,
+    "chosen_probability": 0.9070925116539001,
+    "maximum_pool_probability": 0.9770371913909912,
+    "candidate_count": 24,
+    "physics_group": "ddbd3eb1cc2e636f4de44b411999304e2240a04ef00ffbb5dc30bc163573ab07",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9999569654464722,
+    "target_requested_color_probability": 0.999046266078949,
+    "target_pattern_argmax": "stripes",
+    "selected_request_score": 0.9990032911300659,
+    "target_request_score": 0.9990032911300659,
+    "target_view_requested_pattern_probability": [
+      0.9789495468139648,
+      0.9993066787719727,
+      0.9973449110984802,
+      0.8622729182243347
+    ],
+    "target_view_weights": [
+      0.2051338106393814,
+      0.47736701369285583,
+      0.2963051497936249,
+      0.021194135770201683
+    ],
+    "oracle_successful_candidates": 16,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.9770371913909912,
+    "successful_candidate_examples": [
+      {
+        "key": "b5151a1116ef9ddbc5a33f772bb880de72afa123cc11357c8e3310d454ce232f",
+        "candidate_index": 1,
+        "view": "sw",
+        "pixel_uv": [
+          114,
+          285
+        ],
+        "predicted_probability": 0.9223316311836243,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "56b5d741e37b826570a3f6e1c5c5e9dd2eea88d3e3f5dfbc3f42cadff5939803",
+        "candidate_index": 4,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          251
+        ],
+        "predicted_probability": 0.8328412771224976,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "5e426ffdac246f933dc749d8c90824d3e7c08b43fa584173c167637cdbeeafff",
+        "candidate_index": 5,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          262
+        ],
+        "predicted_probability": 0.8588290214538574,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "c0b96ac828b03105e4263fb86198c7caa93a2c02caed4f67433ffb04b8ff762f",
+        "candidate_index": 6,
+        "view": "sw",
+        "pixel_uv": [
+          118,
+          294
+        ],
+        "predicted_probability": 0.9364467859268188,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "7c0307496fe7adfc8e288e01b126776bfd37543d668ae15b5833df1cefd39e0f",
+        "candidate_index": 7,
+        "view": "sw",
+        "pixel_uv": [
+          125,
+          249
+        ],
+        "predicted_probability": 0.918749988079071,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene376/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the plain blue cup.",
+      "color": "blue",
+      "pattern": "plain"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "blue/plain",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999788999557495,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191935300827026,
+      "pattern_probability": 0.9994458556175232,
+      "color_probability": 0.99978107213974
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.9994458556175232,
+    "target_requested_color_probability": 0.99978107213974,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9992270469665527,
+    "target_request_score": 0.9992270469665527,
+    "target_view_requested_pattern_probability": [
+      0.9908401370048523,
+      0.992201566696167,
+      0.9412150382995605,
+      0.948444128036499
+    ],
+    "target_view_weights": [
+      0.15444259345531464,
+      0.11830756068229675,
+      0.4686221778392792,
+      0.25862765312194824
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7372381091117859,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7372381091117859,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene435/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the plain white cup.",
+      "color": "white",
+      "pattern": "plain"
+    },
+    "category": "overconfident_legacy_lock",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "white/plain",
+    "selected_nearest_real_center_error_mm": 0.4518833652554383,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        110,
+        276
+      ],
+      "world_xyz_m": [
+        0.3104664316518623,
+        0.09390540789049451,
+        0.058872297746268065
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9999403953552246,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9070925116539001,
+      "legacy_handle_score": 0.9999045729637146,
+      "pattern_probability": 0.9999216794967651,
+      "color_probability": 0.9998323917388916
+    },
+    "max_rise_mm": 5.183149827097798,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9070925116539001,
+    "chosen_probability": 0.9070925116539001,
+    "maximum_pool_probability": 0.9770371913909912,
+    "candidate_count": 24,
+    "physics_group": "ddbd3eb1cc2e636f4de44b411999304e2240a04ef00ffbb5dc30bc163573ab07",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9999216794967651,
+    "target_requested_color_probability": 0.9998323917388916,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9997540712356567,
+    "target_request_score": 0.9997540712356567,
+    "target_view_requested_pattern_probability": [
+      0.9857802987098694,
+      0.9043375253677368,
+      0.9671244025230408,
+      0.9180201888084412
+    ],
+    "target_view_weights": [
+      0.15954479575157166,
+      0.41690313816070557,
+      0.14934676885604858,
+      0.2742053270339966
+    ],
+    "oracle_successful_candidates": 16,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.9770371913909912,
+    "successful_candidate_examples": [
+      {
+        "key": "b5151a1116ef9ddbc5a33f772bb880de72afa123cc11357c8e3310d454ce232f",
+        "candidate_index": 1,
+        "view": "sw",
+        "pixel_uv": [
+          114,
+          285
+        ],
+        "predicted_probability": 0.9223316311836243,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "56b5d741e37b826570a3f6e1c5c5e9dd2eea88d3e3f5dfbc3f42cadff5939803",
+        "candidate_index": 4,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          251
+        ],
+        "predicted_probability": 0.8328412771224976,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "5e426ffdac246f933dc749d8c90824d3e7c08b43fa584173c167637cdbeeafff",
+        "candidate_index": 5,
+        "view": "sw",
+        "pixel_uv": [
+          112,
+          262
+        ],
+        "predicted_probability": 0.8619540333747864,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "c0b96ac828b03105e4263fb86198c7caa93a2c02caed4f67433ffb04b8ff762f",
+        "candidate_index": 6,
+        "view": "sw",
+        "pixel_uv": [
+          118,
+          294
+        ],
+        "predicted_probability": 0.9364467859268188,
+        "is_legacy": false,
+        "selected": false
+      },
+      {
+        "key": "7c0307496fe7adfc8e288e01b126776bfd37543d668ae15b5833df1cefd39e0f",
+        "candidate_index": 7,
+        "view": "sw",
+        "pixel_uv": [
+          125,
+          249
+        ],
+        "predicted_probability": 0.918749988079071,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene551/request04",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the white cup with a leaf pattern.",
+      "color": "white",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "white/leaf",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999470710754395,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.981185257434845,
+      "pattern_probability": 0.131636843085289,
+      "color_probability": 0.9999392032623291
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.131636843085289,
+    "target_requested_color_probability": 0.9999392032623291,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.1316288411617279,
+    "target_request_score": 0.1316288411617279,
+    "target_view_requested_pattern_probability": [
+      0.2224201112985611,
+      0.05635824427008629,
+      0.015677526593208313,
+      0.19433973729610443
+    ],
+    "target_view_weights": [
+      0.9901800155639648,
+      0.0011613230453804135,
+      0.001365429605357349,
+      0.007293157745152712
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene639/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the blue cup with a flower pattern.",
+      "color": "blue",
+      "pattern": "flower"
+    },
+    "category": "color_conflict_selection",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "black/flower",
+    "selected_nearest_real_center_error_mm": 0.5742616262822484,
+    "selected_candidate": "cup_01",
+    "target_candidate": "cup_02",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "sw",
+      "pixel_uv": [
+        46,
+        241
+      ],
+      "world_xyz_m": [
+        0.29335652241666577,
+        0.230811991138263,
+        0.07410747522470984
+      ],
+      "candidate_id": "cup_01",
+      "handle_probability": 0.9995952844619751,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9192708134651184,
+      "legacy_handle_score": 0.7208501696586609,
+      "pattern_probability": 0.9537127017974854,
+      "color_probability": 0.0002614207041915506
+    },
+    "max_rise_mm": 0.00013158459371415132,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9192708134651184,
+    "chosen_probability": 0.9192708134651184,
+    "maximum_pool_probability": 0.9593750238418579,
+    "candidate_count": 24,
+    "physics_group": "ad9c7a54ab211bd09ff4a1592ab3a763e1788506c4e0c98822df281d52143f84",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 8.058141975197941e-05,
+    "target_requested_color_probability": 0.9990405440330505,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.0002493202337063849,
+    "target_request_score": 8.05041054263711e-05,
+    "target_view_requested_pattern_probability": [
+      0.028985433280467987,
+      5.464609421323985e-05,
+      0.000861255219206214,
+      0.002322231652215123
+    ],
+    "target_view_weights": [
+      0.534451961517334,
+      0.11741261184215546,
+      0.1639227420091629,
+      0.18421265482902527
+    ]
+  },
+  {
+    "sample_id": "scene662/request03",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the plain blue cup.",
+      "color": "blue",
+      "pattern": "plain"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "blue/plain",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999778866767883,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191928148269653,
+      "pattern_probability": 0.9988991022109985,
+      "color_probability": 0.9997684359550476
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.9988991022109985,
+    "target_requested_color_probability": 0.9997684359550476,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9986677765846252,
+    "target_request_score": 0.9986677765846252,
+    "target_view_requested_pattern_probability": [
+      0.984027624130249,
+      0.9848677515983582,
+      0.8888939619064331,
+      0.913712203502655
+    ],
+    "target_view_weights": [
+      0.18724007904529572,
+      0.1250615417957306,
+      0.40325620770454407,
+      0.2844421863555908
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7372381091117859,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7372381091117859,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene687/request05",
+    "level": "L1",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9998108744621277,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7191289067268372,
+      "pattern_probability": 0.9925162196159363,
+      "color_probability": 0.9913819432258606
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9925162196159363,
+    "target_requested_color_probability": 0.9913819432258606,
+    "target_pattern_argmax": "leaf",
+    "selected_request_score": 0.9839626550674438,
+    "target_request_score": 0.9839626550674438,
+    "target_view_requested_pattern_probability": [
+      0.7495608329772949,
+      0.01903286576271057,
+      0.16173683106899261,
+      0.015141552314162254
+    ],
+    "target_view_weights": [
+      0.9917968511581421,
+      0.00022892515698913485,
+      0.007923168130218983,
+      5.1052735216217116e-05
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.23046875,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.23046875,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene011/request01",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the black cup with a bird pattern.",
+      "color": "black",
+      "pattern": "bird"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "black/bird",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999522566795349,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.9811912775039673,
+      "pattern_probability": 0.993822455406189,
+      "color_probability": 0.9998526573181152
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.993822455406189,
+    "target_requested_color_probability": 0.9998526573181152,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.9936760067939758,
+    "target_request_score": 0.9936760067939758,
+    "target_view_requested_pattern_probability": [
+      0.8209244012832642,
+      0.8875975608825684,
+      0.03821665793657303,
+      0.006982000544667244
+    ],
+    "target_view_weights": [
+      0.2882593870162964,
+      0.6824746131896973,
+      0.019471900537610054,
+      0.009794105775654316
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene016/request04",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the blue cup with stripes.",
+      "color": "blue",
+      "pattern": "stripes"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "blue/stripes",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9998584389686584,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7191715836524963,
+      "pattern_probability": 0.9999122619628906,
+      "color_probability": 0.9951504468917847
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9999122619628906,
+    "target_requested_color_probability": 0.9951504468917847,
+    "target_pattern_argmax": "stripes",
+    "selected_request_score": 0.9950631260871887,
+    "target_request_score": 0.9950631260871887,
+    "target_view_requested_pattern_probability": [
+      0.866239607334137,
+      0.9989873766899109,
+      0.9895117878913879,
+      0.9988815188407898
+    ],
+    "target_view_weights": [
+      0.4160614609718323,
+      0.3339795470237732,
+      0.24364076554775238,
+      0.006318134721368551
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.2265625,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.2265625,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene129/request03",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the white cup with a leaf pattern.",
+      "color": "white",
+      "pattern": "leaf"
+    },
+    "category": "same_color_wrong_pattern",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "white/stripes",
+    "selected_nearest_real_center_error_mm": 2.4822832256331075,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_03",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        310,
+        185
+      ],
+      "world_xyz_m": [
+        0.17925534993830106,
+        -0.1552948352955429,
+        0.0746248041426622
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999130964279175,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 1.0,
+      "legacy_handle_score": 0.7099906206130981,
+      "pattern_probability": 0.006863977760076523,
+      "color_probability": 0.9994227886199951
+    },
+    "max_rise_mm": 7.151276144173879e-05,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 1.0,
+    "chosen_probability": 1.0,
+    "maximum_pool_probability": 1.0,
+    "candidate_count": 18,
+    "physics_group": "8784fe8accae73e3bf10d4f7d4d852df2381568832bcd551f31be36f11a24a8a",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.00584569713100791,
+    "target_requested_color_probability": 0.9995562434196472,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.006860015913844109,
+    "target_request_score": 0.005843102931976318,
+    "target_view_requested_pattern_probability": [
+      0.08226186782121658,
+      0.0033705823589116335,
+      0.011123416014015675,
+      0.12138331681489944
+    ],
+    "target_view_weights": [
+      0.8347460031509399,
+      0.0021525095216929913,
+      0.003738532541319728,
+      0.15936286747455597
+    ]
+  },
+  {
+    "sample_id": "scene145/request04",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the plain green cup.",
+      "color": "green",
+      "pattern": "plain"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "green/plain",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999743103981018,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191903114318848,
+      "pattern_probability": 0.9999226331710815,
+      "color_probability": 0.9987102746963501
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.9999226331710815,
+    "target_requested_color_probability": 0.9987102746963501,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9986330270767212,
+    "target_request_score": 0.9986330270767212,
+    "target_view_requested_pattern_probability": [
+      0.9951475262641907,
+      0.9964544773101807,
+      0.9182698130607605,
+      0.9945557117462158
+    ],
+    "target_view_weights": [
+      0.16132473945617676,
+      0.1318908929824829,
+      0.5220223665237427,
+      0.18476203083992004
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7463527321815491,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7463527321815491,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene216/request03",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the green cup with a flower pattern.",
+      "color": "green",
+      "pattern": "flower"
+    },
+    "category": "color_conflict_selection",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "blue/flower",
+    "selected_nearest_real_center_error_mm": 0.17850483809020642,
+    "selected_candidate": "cup_02",
+    "target_candidate": "cup_01",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "se",
+      "pixel_uv": [
+        280,
+        322
+      ],
+      "world_xyz_m": [
+        0.6181540174683875,
+        -0.1002950105449899,
+        0.05661013811165039
+      ],
+      "candidate_id": "cup_02",
+      "handle_probability": 0.9999887347221375,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 1.0,
+      "legacy_handle_score": 0.9807977676391602,
+      "pattern_probability": 0.9823747277259827,
+      "color_probability": 0.0005320163909345865
+    },
+    "max_rise_mm": 0.00045995394466064043,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 1.0,
+    "chosen_probability": 1.0,
+    "maximum_pool_probability": 1.0,
+    "candidate_count": 24,
+    "physics_group": "c0e671e7a4c7849d522f8c818c4a8bbd91b8fdf2f12aed2e09dac596590386aa",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.00035219109850004315,
+    "target_requested_color_probability": 0.9971991777420044,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.0005226394860073924,
+    "target_request_score": 0.0003512046823743731,
+    "target_view_requested_pattern_probability": [
+      0.00875093974173069,
+      0.0043173134326934814,
+      0.015047527849674225,
+      0.11216885596513748
+    ],
+    "target_view_weights": [
+      0.29176950454711914,
+      0.06378806382417679,
+      0.509875476360321,
+      0.134566992521286
+    ]
+  },
+  {
+    "sample_id": "scene216/request04",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the plain green cup.",
+      "color": "green",
+      "pattern": "plain"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "green/plain",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999638199806213,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191835761070251,
+      "pattern_probability": 0.9998637437820435,
+      "color_probability": 0.9985981583595276
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.9998637437820435,
+    "target_requested_color_probability": 0.9985981583595276,
+    "target_pattern_argmax": "plain",
+    "selected_request_score": 0.9984620809555054,
+    "target_request_score": 0.9984620809555054,
+    "target_view_requested_pattern_probability": [
+      0.9754020571708679,
+      0.9992668032646179,
+      0.9921842217445374,
+      0.9960713386535645
+    ],
+    "target_view_weights": [
+      0.46588510274887085,
+      0.11404206603765488,
+      0.2873160243034363,
+      0.13275684416294098
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7463527321815491,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7463527321815491,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene277/request01",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the black cup with a flower pattern.",
+      "color": "black",
+      "pattern": "flower"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "black/flower",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.999787449836731,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7190938591957092,
+      "pattern_probability": 0.9671661257743835,
+      "color_probability": 0.9986867308616638
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9671661257743835,
+    "target_requested_color_probability": 0.9986867308616638,
+    "target_pattern_argmax": "flower",
+    "selected_request_score": 0.96589595079422,
+    "target_request_score": 0.96589595079422,
+    "target_view_requested_pattern_probability": [
+      0.7027337551116943,
+      0.9605870842933655,
+      0.6666358113288879,
+      0.0016179339727386832
+    ],
+    "target_view_weights": [
+      0.007979711517691612,
+      0.9916752576828003,
+      0.0002296437742188573,
+      0.00011539155821083114
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.23046875,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.23046875,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene328/request03",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999610185623169,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191773176193237,
+      "pattern_probability": 0.8027213215827942,
+      "color_probability": 0.9998420476913452
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.8027213215827942,
+    "target_requested_color_probability": 0.9998420476913452,
+    "target_pattern_argmax": "leaf",
+    "selected_request_score": 0.8025945425033569,
+    "target_request_score": 0.8025945425033569,
+    "target_view_requested_pattern_probability": [
+      0.40054914355278015,
+      0.07989811897277832,
+      0.21432697772979736,
+      0.004224441479891539
+    ],
+    "target_view_weights": [
+      0.9975464940071106,
+      0.0008606275077909231,
+      0.0012168461689725518,
+      0.0003759858664125204
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7463527321815491,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7463527321815491,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene537/request01",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the black cup with a bird pattern.",
+      "color": "black",
+      "pattern": "bird"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "black/bird",
+    "selected_nearest_real_center_error_mm": 0.04297993446214522,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "ne",
+      "pixel_uv": [
+        323,
+        218
+      ],
+      "world_xyz_m": [
+        0.27301970111402263,
+        -0.048008181393552785,
+        0.05744537182429654
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999510645866394,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.1380208283662796,
+      "legacy_handle_score": 0.9811904430389404,
+      "pattern_probability": 0.9936058521270752,
+      "color_probability": 0.999775230884552
+    },
+    "max_rise_mm": 1.2467501698964558,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.1380208283662796,
+    "chosen_probability": 0.1380208283662796,
+    "maximum_pool_probability": 0.23434336483478546,
+    "candidate_count": 32,
+    "physics_group": "8f1d903b956cfe2557fd62ab9084cd3b5733e99b5d46ccc4af04eea869d56fa3",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9936058521270752,
+    "target_requested_color_probability": 0.999775230884552,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.9933825135231018,
+    "target_request_score": 0.9933825135231018,
+    "target_view_requested_pattern_probability": [
+      0.23559068143367767,
+      0.888222873210907,
+      0.06798682361841202,
+      0.004545255098491907
+    ],
+    "target_view_weights": [
+      0.08744919300079346,
+      0.8965959548950195,
+      0.011221806518733501,
+      0.004733096342533827
+    ],
+    "oracle_successful_candidates": 0,
+    "oracle_candidate_recall": false,
+    "highest_predicted_probability_among_successful": 0,
+    "successful_candidate_examples": []
+  },
+  {
+    "sample_id": "scene599/request01",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the black cup with a flower pattern.",
+      "color": "black",
+      "pattern": "flower"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "black/flower",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9997884631156921,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7190968990325928,
+      "pattern_probability": 0.8842898607254028,
+      "color_probability": 0.998881995677948
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.8842898607254028,
+    "target_requested_color_probability": 0.998881995677948,
+    "target_pattern_argmax": "flower",
+    "selected_request_score": 0.8833011984825134,
+    "target_request_score": 0.8833011984825134,
+    "target_view_requested_pattern_probability": [
+      0.7022940516471863,
+      0.8771071434020996,
+      0.3054279386997223,
+      0.00544385751709342
+    ],
+    "target_view_weights": [
+      0.15703243017196655,
+      0.8426272869110107,
+      0.0002044634602498263,
+      0.0001358190056635067
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.23046875,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.23046875,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene600/request03",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the yellow cup with a leaf pattern.",
+      "color": "yellow",
+      "pattern": "leaf"
+    },
+    "category": "overconfident_new_candidate",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.360431401867172,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        340,
+        287
+      ],
+      "world_xyz_m": [
+        0.38004517724162157,
+        -0.06032707563604767,
+        0.03091115173490455
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9999610781669617,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9773411750793457,
+      "legacy_handle_score": 0.5191774368286133,
+      "pattern_probability": 0.8496289849281311,
+      "color_probability": 0.9998737573623657
+    },
+    "max_rise_mm": 30.475930104620982,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.5883811712265015,
+    "chosen_probability": 0.9773411750793457,
+    "maximum_pool_probability": 0.9773411750793457,
+    "candidate_count": 32,
+    "physics_group": "53c4ada5ec440627c85e71b36f4a281313b60cfc6ca1b3e443877a9d4df10b0f",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": false,
+    "target_requested_pattern_probability": 0.8496289849281311,
+    "target_requested_color_probability": 0.9998737573623657,
+    "target_pattern_argmax": "leaf",
+    "selected_request_score": 0.8495216965675354,
+    "target_request_score": 0.8495216965675354,
+    "target_view_requested_pattern_probability": [
+      0.4970342516899109,
+      0.06353753060102463,
+      0.11174920201301575,
+      0.0009839871199801564
+    ],
+    "target_view_weights": [
+      0.9977760910987854,
+      0.0008863933035172522,
+      0.0010462034260854125,
+      0.000291284522973001
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.7463527321815491,
+    "successful_candidate_examples": [
+      {
+        "key": "e5e07dd01a43acbaeb63b88956c1635d213e3c93de1526b929bdb17c5ccac645",
+        "candidate_index": 25,
+        "view": "nw",
+        "pixel_uv": [
+          350,
+          289
+        ],
+        "predicted_probability": 0.7463527321815491,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene699/request04",
+    "level": "L2",
+    "request": {
+      "text": "Pick up the blue cup with stripes.",
+      "color": "blue",
+      "pattern": "stripes"
+    },
+    "category": "low_confidence_pool_legacy_fallback",
+    "outcome": "pick_failed",
+    "selected_actual_attributes": "blue/stripes",
+    "selected_nearest_real_center_error_mm": 2.0241396938252643,
+    "selected_candidate": "cup_00",
+    "target_candidate": "cup_00",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": true,
+    "gt_part_at_selected_pixel": 2,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "nw",
+      "pixel_uv": [
+        427,
+        273
+      ],
+      "world_xyz_m": [
+        0.27577503322070207,
+        -0.09398884226290516,
+        0.07420494914726261
+      ],
+      "candidate_id": "cup_00",
+      "handle_probability": 0.9998517632484436,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.3528645932674408,
+      "legacy_handle_score": 0.7191595435142517,
+      "pattern_probability": 0.9998890161514282,
+      "color_probability": 0.9944868683815002
+    },
+    "max_rise_mm": 15.060653708500341,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.3528645932674408,
+    "chosen_probability": 0.3528645932674408,
+    "maximum_pool_probability": 0.3763020932674408,
+    "candidate_count": 32,
+    "physics_group": "6a4a5b933559b538baa3b80eec62b9e30090b86344e16f2b6fce77e5bee69ebc",
+    "gate_legacy_safe": false,
+    "gate_best_below_minimum": true,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.9998890161514282,
+    "target_requested_color_probability": 0.9944868683815002,
+    "target_pattern_argmax": "stripes",
+    "selected_request_score": 0.9943764805793762,
+    "target_request_score": 0.9943764805793762,
+    "target_view_requested_pattern_probability": [
+      0.8710400462150574,
+      0.9990975856781006,
+      0.9780312180519104,
+      0.999213457107544
+    ],
+    "target_view_weights": [
+      0.413178026676178,
+      0.3788668215274811,
+      0.1960553526878357,
+      0.011899798177182674
+    ],
+    "oracle_successful_candidates": 1,
+    "oracle_candidate_recall": true,
+    "highest_predicted_probability_among_successful": 0.2265625,
+    "successful_candidate_examples": [
+      {
+        "key": "ff8003a2ae1539555cf548dffb095ceb2846c4da9db56d0a1f7bb216a47261f8",
+        "candidate_index": 14,
+        "view": "se",
+        "pixel_uv": [
+          105,
+          258
+        ],
+        "predicted_probability": 0.2265625,
+        "is_legacy": false,
+        "selected": false
+      }
+    ]
+  },
+  {
+    "sample_id": "scene153/request03",
+    "level": "L3",
+    "request": {
+      "text": "Pick up the yellow cup with a flower pattern.",
+      "color": "yellow",
+      "pattern": "flower"
+    },
+    "category": "same_color_wrong_pattern",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.2285053789776392,
+    "selected_candidate": "cup_03",
+    "target_candidate": "cup_02",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "se",
+      "pixel_uv": [
+        67,
+        309
+      ],
+      "world_xyz_m": [
+        0.4579392431118876,
+        -0.264704769029081,
+        0.07422119544330225
+      ],
+      "candidate_id": "cup_03",
+      "handle_probability": 0.9999802708625793,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9622395634651184,
+      "legacy_handle_score": 0.7075307965278625,
+      "pattern_probability": 0.08542007207870483,
+      "color_probability": 0.999338686466217
+    },
+    "max_rise_mm": 0.0006806786499793938,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9622395634651184,
+    "chosen_probability": 0.9622395634651184,
+    "maximum_pool_probability": 0.9622395634651184,
+    "candidate_count": 32,
+    "physics_group": "62788fc5129951ed75442957f07fc7a902c2ae428c115fda4cc690f87f47a84f",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.008395029231905937,
+    "target_requested_color_probability": 0.997733473777771,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.08536358177661896,
+    "target_request_score": 0.008376001380383968,
+    "target_view_requested_pattern_probability": [
+      0.08675369620323181,
+      0.1919996440410614,
+      0.03368818387389183,
+      0.003163748187944293
+    ],
+    "target_view_weights": [
+      0.0976114571094513,
+      0.8005905747413635,
+      0.06978557258844376,
+      0.032012466341257095
+    ]
+  },
+  {
+    "sample_id": "scene356/request03",
+    "level": "L3",
+    "request": {
+      "text": "Pick up the yellow cup with a flower pattern.",
+      "color": "yellow",
+      "pattern": "flower"
+    },
+    "category": "same_color_wrong_pattern",
+    "outcome": "other_cup_lifted",
+    "selected_actual_attributes": "yellow/leaf",
+    "selected_nearest_real_center_error_mm": 2.2285053789776392,
+    "selected_candidate": "cup_03",
+    "target_candidate": "cup_02",
+    "target_candidate_detected": true,
+    "selected_candidate_is_target": false,
+    "gt_part_at_selected_pixel": 0,
+    "prediction": {
+      "status": "PICK",
+      "selected_view": "se",
+      "pixel_uv": [
+        67,
+        309
+      ],
+      "world_xyz_m": [
+        0.4579392431118876,
+        -0.264704769029081,
+        0.07422119544330225
+      ],
+      "candidate_id": "cup_03",
+      "handle_probability": 0.9999766945838928,
+      "selector_version": "cupgraph_graspcritic_v2",
+      "grasp_success_probability": 0.9622395634651184,
+      "legacy_handle_score": 0.7074945569038391,
+      "pattern_probability": 0.1620909571647644,
+      "color_probability": 0.9993199110031128
+    },
+    "max_rise_mm": 0.0006806786499793938,
+    "terminal_hold_seconds": 0.0,
+    "legacy_probability": 0.9622395634651184,
+    "chosen_probability": 0.9622395634651184,
+    "maximum_pool_probability": 0.9622395634651184,
+    "candidate_count": 32,
+    "physics_group": "62788fc5129951ed75442957f07fc7a902c2ae428c115fda4cc690f87f47a84f",
+    "gate_legacy_safe": true,
+    "gate_best_below_minimum": false,
+    "gate_margin_too_small": true,
+    "target_requested_pattern_probability": 0.10061081498861313,
+    "target_requested_color_probability": 0.998245358467102,
+    "target_pattern_argmax": "bird",
+    "selected_request_score": 0.16198071837425232,
+    "target_request_score": 0.10043428093194962,
+    "target_view_requested_pattern_probability": [
+      0.08089354634284973,
+      0.3969874382019043,
+      0.0324934683740139,
+      0.004961629863828421
+    ],
+    "target_view_weights": [
+      0.09787437319755554,
+      0.8011119365692139,
+      0.05956903472542763,
+      0.041444696485996246
+    ]
+  }
+]

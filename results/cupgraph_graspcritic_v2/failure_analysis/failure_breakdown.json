@@ -1,0 +1,47 @@
+{
+  "failure_requests": 29,
+  "by_category": {
+    "color_conflict_selection": {
+      "total": 3,
+      "L1": 2,
+      "L2": 1,
+      "L3": 0
+    },
+    "low_confidence_pool_legacy_fallback": {
+      "total": 12,
+      "L1": 6,
+      "L2": 6,
+      "L3": 0
+    },
+    "overconfident_legacy_lock": {
+      "total": 4,
+      "L1": 4,
+      "L2": 0,
+      "L3": 0
+    },
+    "overconfident_new_candidate": {
+      "total": 6,
+      "L1": 2,
+      "L2": 4,
+      "L3": 0
+    },
+    "same_color_wrong_pattern": {
+      "total": 3,
+      "L1": 0,
+      "L2": 1,
+      "L3": 2
+    },
+    "spurious_geometry_candidate": {
+      "total": 1,
+      "L1": 1,
+      "L2": 0,
+      "L3": 0
+    }
+  },
+  "gt_handle_pixels_among_grasp_failures": 22,
+  "physical_failure_requests_with_a_successful_current_pool_candidate": 16,
+  "physical_failure_requests_with_no_successful_current_pool_candidate": 6,
+  "unique_diagnostic_robot_episodes": 128,
+  "no_training_or_model_changes": true,
+  "gt_usage": "Post-hoc masks/physical metadata only; oracle outcomes are VAL diagnostics, never training data or a reported model score."
+}

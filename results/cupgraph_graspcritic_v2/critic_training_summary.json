@@ -1,0 +1,108 @@
+{
+  "fixed_train_requests": 1050,
+  "physical_groups": 374,
+  "candidate_samples": 10043,
+  "positive_labels": 9515,
+  "negative_labels": 528,
+  "feature_count": 51,
+  "training_holdout_groups": 63,
+  "models": [
+    {
+      "model": "extra_trees_leaf2",
+      "rule": {
+        "enabled": true,
+        "margin": 0.1,
+        "min_probability": 0.9,
+        "legacy_safe_probability": 0.9
+      },
+      "holdout_successes": 63,
+      "holdout_legacy_successes": 62,
+      "holdout_groups": 63,
+      "gains": 1,
+      "regressions": 0,
+      "changes": 6,
+      "selection_tuple": [
+        63,
+        0,
+        -6,
+        0.1,
+        0.9,
+        -0.9
+      ]
+    },
+    {
+      "model": "extra_trees_leaf5",
+      "rule": {
+        "enabled": true,
+        "margin": 0.1,
+        "min_probability": 0.9,
+        "legacy_safe_probability": 0.9
+      },
+      "holdout_successes": 63,
+      "holdout_legacy_successes": 62,
+      "holdout_groups": 63,
+      "gains": 1,
+      "regressions": 0,
+      "changes": 7,
+      "selection_tuple": [
+        63,
+        0,
+        -7,
+        0.1,
+        0.9,
+        -0.9
+      ]
+    },
+    {
+      "model": "hist_gbdt",
+      "rule": {
+        "enabled": true,
+        "margin": 0.0,
+        "min_probability": 0.9,
+        "legacy_safe_probability": 0.97
+      },
+      "holdout_successes": 63,
+      "holdout_legacy_successes": 62,
+      "holdout_groups": 63,
+      "gains": 1,
+      "regressions": 0,
+      "changes": 9,
+      "selection_tuple": [
+        63,
+        0,
+        -9,
+        0.0,
+        0.9,
+        -0.97
+      ]
+    }
+  ],
+  "selected": {
+    "model": "extra_trees_leaf2",
+    "rule": {
+      "enabled": true,
+      "margin": 0.1,
+      "min_probability": 0.9,
+      "legacy_safe_probability": 0.9
+    },
+    "holdout_successes": 63,
+    "holdout_legacy_successes": 62,
+    "holdout_groups": 63,
+    "gains": 1,
+    "regressions": 0,
+    "changes": 6,
+    "selection_tuple": [
+      63,
+      0,
+      -6,
+      0.1,
+      0.9,
+      -0.9
+    ]
+  },
+  "export_max_abs_error": 2.9377494548121774e-08,
+  "checkpoint": "/home/huskypaul/projects/caferobotproject/experiments/cupgraph_graspcritic_v2/runs/20261129_134037_380306/cupgraph_graspcritic_v2.pth",
+  "checkpoint_sha256": "fe3fee9d3fa5d23ebba22ea8e2cfddb596c515f18bc8a724505c538299a86a99",
+  "base_checkpoint_sha256": "fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a",
+  "val_used_for_training": false
+}
