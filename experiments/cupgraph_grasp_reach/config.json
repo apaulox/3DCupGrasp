@@ -1,0 +1,6 @@
+{
+  "workers": 12,
+  "folds": 5,
+  "seed": 37,
+  "original_alternates": 6
+}

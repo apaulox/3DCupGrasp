@@ -1,5 +1,5 @@
 {
   "max_level": 3,
   "baseline_checkpoint": "weights/baseline.pth",
-  "improved_checkpoint": "weights/cupgraph_graspcritic_v2.pth"
+  "improved_checkpoint": "weights/cupgraph_clip_top_graspcritic.pth"
 }

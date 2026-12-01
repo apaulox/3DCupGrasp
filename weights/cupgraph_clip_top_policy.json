@@ -1,0 +1,52 @@
+{
+  "config": {
+    "base_checkpoint": "weights/cupgraph_graspcritic_v2.pth",
+    "clip_checkpoint": "experiments/cupgraph_foundation/weights/ViT-B-32.pt",
+    "clip_views": 3,
+    "color_anchor": 0.8,
+    "color_floor": 0.05,
+    "same_color_min": 0.45,
+    "policy_grid": {
+      "max_log_gap": [
+        0.15,
+        0.5,
+        1.25,
+        2.5,
+        4
+      ],
+      "low_pattern_score": [
+        0.45,
+        0.75,
+        0.92
+      ],
+      "clip_weight": [
+        0.2,
+        0.4,
+        0.6,
+        0.75
+      ],
+      "clip_margin": [
+        0.15,
+        0.6,
+        1.2
+      ],
+      "fused_margin": [
+        0,
+        0.2,
+        0.5
+      ]
+    },
+    "robot_workers": 8
+  },
+  "selection": {
+    "max_log_gap": 4,
+    "low_pattern_score": 0.92,
+    "clip_weight": 0.2,
+    "clip_margin": 0.15,
+    "fused_margin": 0,
+    "enabled": true
+  },
+  "split": "TRAIN",
+  "grouped_holdout": true,
+  "val_used_to_fit": false
+}

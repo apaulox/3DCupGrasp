@@ -14,3 +14,11 @@ scikit-learn==1.5.2
 scipy==1.14.1
 joblib==1.4.2
 threadpoolctl==3.5.0
+
+# CLIP import for the installed runtime
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+ftfy==6.3.1
+regex
+
+ultralytics==8.3.230
+opencv-python==4.11.0.86

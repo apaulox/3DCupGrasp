@@ -1,0 +1,10 @@
+{
+  "sam_weight": "experiments/cupgraph_foundation/weights/mobile_sam.pt",
+  "seed_probability": 0.55,
+  "min_seed_coverage": 0.55,
+  "extra_per_view": 2,
+  "extra_per_request": 6,
+  "seed": 29,
+  "train_easy_groups": 45,
+  "robot_workers": 8
+}

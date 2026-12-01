@@ -1,0 +1,20 @@
+{
+  "offline_requests": [
+    "scene376/request03",
+    "scene662/request03",
+    "scene145/request04",
+    "scene328/request03",
+    "scene600/request03",
+    "scene001/request01",
+    "scene004/request01",
+    "scene001/request02"
+  ],
+  "paired_successes": 530,
+  "notebook_example_prediction_and_robot_smoke": {
+    "previous_sha256": "7a05b9603b24c8434e14f5c20c5decca34983caf7f6c1ef9667f96ba6adc5092",
+    "smoke_sample": "scene376/request03",
+    "example_then_prediction_then_robot_passed": true,
+    "inference_source_changed": false
+  },
+  "val_used_for_fitting": false
+}

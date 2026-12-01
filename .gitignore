@@ -20,3 +20,6 @@
 **/*.pyc
 **/.ipynb_checkpoints/
 **/training_deps/
+!/weights/cupgraph_clip_top_policy.json
+!/weights/cupgraph_clip_vit_b32.pt
+!/weights/mobile_sam.pt

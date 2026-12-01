@@ -1,0 +1,583 @@
+{
+  "example": "scene376/request03",
+  "robot_gif_frames": 50,
+  "comparison_sha256": "4b01455c8180780360a250d4c2ea8cf623ccd6306d012b9c516cba91dc701c37",
+  "sam_point_cases": [
+    {
+      "sample_id": "scene173/request02",
+      "level": "L1",
+      "request": "Pick up the plain white cup.",
+      "before": {
+        "view": "se",
+        "pixel_uv": [
+          163,
+          212
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          88,
+          332
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene173_request02.png"
+    },
+    {
+      "sample_id": "scene376/request03",
+      "level": "L1",
+      "request": "Pick up the plain blue cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "outcome": "pick_failed"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": true,
+      "image": "sam_cases/scene376_request03.png"
+    },
+    {
+      "sample_id": "scene468/request04",
+      "level": "L1",
+      "request": "Pick up the plain white cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          342,
+          316
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          141,
+          316
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene468_request04.png"
+    },
+    {
+      "sample_id": "scene550/request02",
+      "level": "L1",
+      "request": "Pick up the plain white cup.",
+      "before": {
+        "view": "se",
+        "pixel_uv": [
+          163,
+          212
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          371,
+          241
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene550_request02.png"
+    },
+    {
+      "sample_id": "scene623/request04",
+      "level": "L1",
+      "request": "Pick up the green cup with stripes.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          284
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          275,
+          242
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene623_request04.png"
+    },
+    {
+      "sample_id": "scene662/request03",
+      "level": "L1",
+      "request": "Pick up the plain blue cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "outcome": "pick_failed"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": true,
+      "image": "sam_cases/scene662_request03.png"
+    },
+    {
+      "sample_id": "scene047/request01",
+      "level": "L2",
+      "request": "Pick up the red cup with a leaf pattern.",
+      "before": {
+        "view": "se",
+        "pixel_uv": [
+          163,
+          212
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          369,
+          232
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene047_request01.png"
+    },
+    {
+      "sample_id": "scene064/request02",
+      "level": "L2",
+      "request": "Pick up the plain black cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          332,
+          326
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          306
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene064_request02.png"
+    },
+    {
+      "sample_id": "scene093/request03",
+      "level": "L2",
+      "request": "Pick up the yellow cup with a leaf pattern.",
+      "before": {
+        "view": "sw",
+        "pixel_uv": [
+          272,
+          330
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          252,
+          339
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene093_request03.png"
+    },
+    {
+      "sample_id": "scene129/request01",
+      "level": "L2",
+      "request": "Pick up the red cup with a leaf pattern.",
+      "before": {
+        "view": "se",
+        "pixel_uv": [
+          163,
+          212
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          369,
+          232
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene129_request01.png"
+    },
+    {
+      "sample_id": "scene145/request04",
+      "level": "L2",
+      "request": "Pick up the plain green cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "outcome": "pick_failed"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          281,
+          243
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": true,
+      "image": "sam_cases/scene145_request04.png"
+    },
+    {
+      "sample_id": "scene159/request02",
+      "level": "L2",
+      "request": "Pick up the plain black cup.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          332,
+          326
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          306
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene159_request02.png"
+    },
+    {
+      "sample_id": "scene164/request01",
+      "level": "L2",
+      "request": "Pick up the blue cup with a flower pattern.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          93,
+          303
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "se",
+        "pixel_uv": [
+          378,
+          237
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene164_request01.png"
+    },
+    {
+      "sample_id": "scene175/request04",
+      "level": "L2",
+      "request": "Pick up the plain green cup.",
+      "before": {
+        "view": "sw",
+        "pixel_uv": [
+          272,
+          330
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          252,
+          339
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene175_request04.png"
+    },
+    {
+      "sample_id": "scene201/request05",
+      "level": "L2",
+      "request": "Pick up the white cup with stripes.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          284
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          236,
+          327
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene201_request05.png"
+    },
+    {
+      "sample_id": "scene328/request03",
+      "level": "L2",
+      "request": "Pick up the yellow cup with a leaf pattern.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "outcome": "pick_failed"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": true,
+      "image": "sam_cases/scene328_request03.png"
+    },
+    {
+      "sample_id": "scene404/request05",
+      "level": "L2",
+      "request": "Pick up the white cup with stripes.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          284
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          236,
+          327
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene404_request05.png"
+    },
+    {
+      "sample_id": "scene433/request04",
+      "level": "L2",
+      "request": "Pick up the plain green cup.",
+      "before": {
+        "view": "sw",
+        "pixel_uv": [
+          272,
+          330
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          252,
+          339
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene433_request04.png"
+    },
+    {
+      "sample_id": "scene489/request02",
+      "level": "L2",
+      "request": "Pick up the black cup with stripes.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          93,
+          303
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "se",
+        "pixel_uv": [
+          379,
+          235
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene489_request02.png"
+    },
+    {
+      "sample_id": "scene559/request01",
+      "level": "L2",
+      "request": "Pick up the blue cup with a flower pattern.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          93,
+          303
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "se",
+        "pixel_uv": [
+          394,
+          261
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene559_request01.png"
+    },
+    {
+      "sample_id": "scene600/request03",
+      "level": "L2",
+      "request": "Pick up the yellow cup with a leaf pattern.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "outcome": "pick_failed"
+      },
+      "after": {
+        "view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": true,
+      "image": "sam_cases/scene600_request03.png"
+    },
+    {
+      "sample_id": "scene616/request02",
+      "level": "L2",
+      "request": "Pick up the black cup with stripes.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          93,
+          303
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "se",
+        "pixel_uv": [
+          379,
+          235
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene616_request02.png"
+    },
+    {
+      "sample_id": "scene649/request03",
+      "level": "L2",
+      "request": "Pick up the blue cup with a bird pattern.",
+      "before": {
+        "view": "nw",
+        "pixel_uv": [
+          332,
+          326
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "nw",
+        "pixel_uv": [
+          341,
+          305
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4041666666666663
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene649_request03.png"
+    },
+    {
+      "sample_id": "scene709/request03",
+      "level": "L2",
+      "request": "Pick up the yellow cup with a leaf pattern.",
+      "before": {
+        "view": "sw",
+        "pixel_uv": [
+          272,
+          330
+        ],
+        "outcome": "success"
+      },
+      "after": {
+        "view": "sw",
+        "pixel_uv": [
+          252,
+          339
+        ],
+        "outcome": "success",
+        "hold_seconds": 1.4
+      },
+      "is_gain": false,
+      "image": "sam_cases/scene709_request03.png"
+    }
+  ]
+}

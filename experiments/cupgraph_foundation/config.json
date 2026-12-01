@@ -1,0 +1,15 @@
+{
+  "detector_confidence": 0.12,
+  "match_iou": 0.22,
+  "detector_weight": 0.5,
+  "clip_low_score": 0.55,
+  "clip_margin": 0.1,
+  "clip_weight": 0.6,
+  "clip_max_views": 3,
+  "color_anchor": 0.8,
+  "color_floor": 0.05,
+  "sam_score_trigger": 0.82,
+  "sam_box_margin_px": 5,
+  "max_level": 3,
+  "robot_workers": 8
+}

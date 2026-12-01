@@ -1,0 +1,464 @@
+{
+  "requests": 546,
+  "baseline_successes": 525,
+  "successes": 530,
+  "success_rate": 0.9706959706959707,
+  "by_level": {
+    "L1": {
+      "requests": 280,
+      "baseline_successes": 271,
+      "successes": 273,
+      "gains": 2,
+      "regressions": 0
+    },
+    "L2": {
+      "requests": 216,
+      "baseline_successes": 206,
+      "successes": 209,
+      "gains": 3,
+      "regressions": 0
+    },
+    "L3": {
+      "requests": 50,
+      "baseline_successes": 48,
+      "successes": 48,
+      "gains": 0,
+      "regressions": 0
+    }
+  },
+  "counts": {
+    "rank_changed": 46,
+    "changed_commands": 46,
+    "baseline_target_handle": 543,
+    "new_target_handle": 543,
+    "both_on_handle": 543,
+    "baseline_both_on_handle_success": 525,
+    "new_both_on_handle_success": 530
+  },
+  "gains": [
+    {
+      "sample_id": "scene376/request03",
+      "level": "L1",
+      "before": "pick_failed",
+      "after": "success",
+      "before_part": "handle",
+      "after_part": "handle",
+      "old_prediction": {
+        "status": "PICK",
+        "selected_view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "world_xyz_m": [
+          0.38004517724162157,
+          -0.06032707563604767,
+          0.03091115173490455
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999788999557495,
+        "selector_version": "cupgraph_clip_graspcritic",
+        "grasp_success_probability": 0.9773411750793457,
+        "legacy_handle_score": 0.5191935300827026,
+        "color_probability": 0.99978107213974,
+        "pattern_probability": 0.9994458556175232
+      },
+      "new_prediction": {
+        "status": "PICK",
+        "selected_view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "world_xyz_m": [
+          0.36695615081979793,
+          -0.0602703347640533,
+          0.03193847157310009
+        ]
+      },
+      "rank_trace": {
+        "selected_cup": "cup_00",
+        "candidate_count": 25,
+        "original_index": 0,
+        "chosen_index": 24,
+        "original": {
+          "status": "PICK",
+          "selected_view": "nw",
+          "pixel_uv": [
+            340,
+            287
+          ],
+          "world_xyz_m": [
+            0.38004517724162157,
+            -0.06032707563604767,
+            0.03091115173490455
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999788999557495
+        },
+        "chosen": {
+          "status": "PICK",
+          "selected_view": "ne",
+          "pixel_uv": [
+            279,
+            245
+          ],
+          "world_xyz_m": [
+            0.36695615081979793,
+            -0.0602703347640533,
+            0.03193847157310009
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999924302101135
+        },
+        "original_hold": 0.47788265347480774,
+        "chosen_hold": 0.7453710436820984,
+        "anchor_reach_error_m": 0.0364585742354393,
+        "selected_sam": true
+      }
+    },
+    {
+      "sample_id": "scene662/request03",
+      "level": "L1",
+      "before": "pick_failed",
+      "after": "success",
+      "before_part": "handle",
+      "after_part": "handle",
+      "old_prediction": {
+        "status": "PICK",
+        "selected_view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "world_xyz_m": [
+          0.38004517724162157,
+          -0.06032707563604767,
+          0.03091115173490455
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999778866767883,
+        "selector_version": "cupgraph_clip_graspcritic",
+        "grasp_success_probability": 0.9773411750793457,
+        "legacy_handle_score": 0.5191928148269653,
+        "color_probability": 0.9997684359550476,
+        "pattern_probability": 0.9988991022109985
+      },
+      "new_prediction": {
+        "status": "PICK",
+        "selected_view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "world_xyz_m": [
+          0.36695615081979793,
+          -0.0602703347640533,
+          0.03193847157310009
+        ]
+      },
+      "rank_trace": {
+        "selected_cup": "cup_00",
+        "candidate_count": 25,
+        "original_index": 0,
+        "chosen_index": 24,
+        "original": {
+          "status": "PICK",
+          "selected_view": "nw",
+          "pixel_uv": [
+            340,
+            287
+          ],
+          "world_xyz_m": [
+            0.38004517724162157,
+            -0.06032707563604767,
+            0.03091115173490455
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999778866767883
+        },
+        "chosen": {
+          "status": "PICK",
+          "selected_view": "ne",
+          "pixel_uv": [
+            279,
+            245
+          ],
+          "world_xyz_m": [
+            0.36695615081979793,
+            -0.0602703347640533,
+            0.03193847157310009
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999919533729553
+        },
+        "original_hold": 0.47788265347480774,
+        "chosen_hold": 0.7453710436820984,
+        "anchor_reach_error_m": 0.0364585742354393,
+        "selected_sam": true
+      }
+    },
+    {
+      "sample_id": "scene145/request04",
+      "level": "L2",
+      "before": "pick_failed",
+      "after": "success",
+      "before_part": "handle",
+      "after_part": "handle",
+      "old_prediction": {
+        "status": "PICK",
+        "selected_view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "world_xyz_m": [
+          0.38004517724162157,
+          -0.06032707563604767,
+          0.03091115173490455
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999743103981018,
+        "selector_version": "cupgraph_clip_graspcritic",
+        "grasp_success_probability": 0.9773411750793457,
+        "legacy_handle_score": 0.5191903114318848,
+        "color_probability": 0.9987102746963501,
+        "pattern_probability": 0.9999226331710815
+      },
+      "new_prediction": {
+        "status": "PICK",
+        "selected_view": "ne",
+        "pixel_uv": [
+          281,
+          243
+        ],
+        "world_xyz_m": [
+          0.3620796260840037,
+          -0.06049134826224256,
+          0.03393752054196314
+        ]
+      },
+      "rank_trace": {
+        "selected_cup": "cup_00",
+        "candidate_count": 25,
+        "original_index": 0,
+        "chosen_index": 24,
+        "original": {
+          "status": "PICK",
+          "selected_view": "nw",
+          "pixel_uv": [
+            340,
+            287
+          ],
+          "world_xyz_m": [
+            0.38004517724162157,
+            -0.06032707563604767,
+            0.03091115173490455
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999743103981018
+        },
+        "chosen": {
+          "status": "PICK",
+          "selected_view": "ne",
+          "pixel_uv": [
+            281,
+            243
+          ],
+          "world_xyz_m": [
+            0.3620796260840037,
+            -0.06049134826224256,
+            0.03393752054196314
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999825954437256
+        },
+        "original_hold": 0.47788265347480774,
+        "chosen_hold": 0.6398809552192688,
+        "anchor_reach_error_m": 0.0364585742354393,
+        "selected_sam": true
+      }
+    },
+    {
+      "sample_id": "scene328/request03",
+      "level": "L2",
+      "before": "pick_failed",
+      "after": "success",
+      "before_part": "handle",
+      "after_part": "handle",
+      "old_prediction": {
+        "status": "PICK",
+        "selected_view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "world_xyz_m": [
+          0.38004517724162157,
+          -0.06032707563604767,
+          0.03091115173490455
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999610185623169,
+        "selector_version": "cupgraph_clip_graspcritic",
+        "grasp_success_probability": 0.9773411750793457,
+        "legacy_handle_score": 0.5191773176193237,
+        "color_probability": 0.9998420476913452,
+        "pattern_probability": 0.8027213215827942
+      },
+      "new_prediction": {
+        "status": "PICK",
+        "selected_view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "world_xyz_m": [
+          0.36695615081979793,
+          -0.0602703347640533,
+          0.03193847157310009
+        ]
+      },
+      "rank_trace": {
+        "selected_cup": "cup_00",
+        "candidate_count": 25,
+        "original_index": 0,
+        "chosen_index": 24,
+        "original": {
+          "status": "PICK",
+          "selected_view": "nw",
+          "pixel_uv": [
+            340,
+            287
+          ],
+          "world_xyz_m": [
+            0.38004517724162157,
+            -0.06032707563604767,
+            0.03091115173490455
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999610185623169
+        },
+        "chosen": {
+          "status": "PICK",
+          "selected_view": "ne",
+          "pixel_uv": [
+            279,
+            245
+          ],
+          "world_xyz_m": [
+            0.36695615081979793,
+            -0.0602703347640533,
+            0.03193847157310009
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999768733978271
+        },
+        "original_hold": 0.47788265347480774,
+        "chosen_hold": 0.7453710436820984,
+        "anchor_reach_error_m": 0.0364585742354393,
+        "selected_sam": true
+      }
+    },
+    {
+      "sample_id": "scene600/request03",
+      "level": "L2",
+      "before": "pick_failed",
+      "after": "success",
+      "before_part": "handle",
+      "after_part": "handle",
+      "old_prediction": {
+        "status": "PICK",
+        "selected_view": "nw",
+        "pixel_uv": [
+          340,
+          287
+        ],
+        "world_xyz_m": [
+          0.38004517724162157,
+          -0.06032707563604767,
+          0.03091115173490455
+        ],
+        "candidate_id": "cup_00",
+        "handle_probability": 0.9999610781669617,
+        "selector_version": "cupgraph_clip_graspcritic",
+        "grasp_success_probability": 0.9773411750793457,
+        "legacy_handle_score": 0.5191774368286133,
+        "color_probability": 0.9998737573623657,
+        "pattern_probability": 0.8496289849281311
+      },
+      "new_prediction": {
+        "status": "PICK",
+        "selected_view": "ne",
+        "pixel_uv": [
+          279,
+          245
+        ],
+        "world_xyz_m": [
+          0.36695615081979793,
+          -0.0602703347640533,
+          0.03193847157310009
+        ]
+      },
+      "rank_trace": {
+        "selected_cup": "cup_00",
+        "candidate_count": 25,
+        "original_index": 0,
+        "chosen_index": 24,
+        "original": {
+          "status": "PICK",
+          "selected_view": "nw",
+          "pixel_uv": [
+            340,
+            287
+          ],
+          "world_xyz_m": [
+            0.38004517724162157,
+            -0.06032707563604767,
+            0.03091115173490455
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999610781669617
+        },
+        "chosen": {
+          "status": "PICK",
+          "selected_view": "ne",
+          "pixel_uv": [
+            279,
+            245
+          ],
+          "world_xyz_m": [
+            0.36695615081979793,
+            -0.0602703347640533,
+            0.03193847157310009
+          ],
+          "candidate_id": "cup_00",
+          "handle_probability": 0.9999796152114868
+        },
+        "original_hold": 0.47788265347480774,
+        "chosen_hold": 0.7453710436820984,
+        "anchor_reach_error_m": 0.0364585742354393,
+        "selected_sam": true
+      }
+    }
+  ],
+  "regressions": [],
+  "baseline_anchor_differences": [],
+  "changed_cups": [],
+  "baseline_failures": {
+    "pick_failed": 18,
+    "no_pick": 1,
+    "other_cup_lifted": 2
+  },
+  "failures": {
+    "pick_failed": 13,
+    "no_pick": 1,
+    "other_cup_lifted": 2
+  },
+  "picking_dir": "experiments/cupgraph_grasp_reach/runs/20261201_221204_172510/predictions_20261201_223232_154350/picking_20261201_223935_862650",
+  "val_used_for_fitting": false,
+  "extra_statistics": {
+    "sam_points_selected": 24
+  },
+  "eligible_for_activation": true
+}

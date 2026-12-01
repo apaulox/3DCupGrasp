@@ -1,0 +1,26 @@
+{
+  "train_only": true,
+  "layouts": 105,
+  "samples": 8154,
+  "positive_holds": 7192,
+  "pools": 261,
+  "primary_pools": 201,
+  "baseline_primary_successes": 198,
+  "selected": {
+    "model": "extra_trees",
+    "policy": {
+      "enabled": true,
+      "max_original": 0.98,
+      "min_replacement": 0.58,
+      "margin": 0.02
+    },
+    "gains": 42,
+    "regressions": 0,
+    "changes": 63,
+    "primary_gains": 0,
+    "primary_regressions": 0,
+    "primary_changes": 16
+  },
+  "ranker_sha256": "d515b8f4bb72f5384b822b06f3d809d410a4d70402092590a30c10fc8c9e5f2a",
+  "source_sha256": "e4dd043e1e621cab767cd0f3b8cbc2d762dc787ce0ad4d30a5466af421bbe4c4"
+}

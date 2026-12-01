@@ -1,38 +1,52 @@
 {
-  "variant": "cupgraph_graspcritic_v2",
-  "private_repository": "apaulox/cup-model",
-  "branch": "codex/cupgraph-v2",
-  "checkpoint": "weights/cupgraph_graspcritic_v2.pth",
-  "checkpoint_sha256": "fe3fee9d3fa5d23ebba22ea8e2cfddb596c515f18bc8a724505c538299a86a99",
-  "checkpoint_bytes": 116003307,
-  "source_files_sha256": {
-    "experiments/cupgraph_graspcritic_v2/rollout_worker.py": "1f132fa9cd622cbdd9c29d1ecc4cbecb5dd09032680cce49913d5adf4f927e63",
-    "experiments/cupgraph_graspcritic_v2/finalize.py": "2cc5f536ab8a2f55cb9858fc0b1f4242d0585dc2e5e06ace6dc43a208b91d187",
-    "experiments/cupgraph_graspcritic_v2/config.json": "1de4e52689dd229ed29b49dc587274490de88cf3d95f79ecdcaecc567583420e",
-    "experiments/cupgraph_graspcritic_v2/run.py": "2f8aed571704e0cca8bfc5dee90815b93ef65cbaf0a40e421c421f3d43684610",
-    "experiments/cupgraph_graspcritic_v2/pipeline.py": "293c85a445be7f3813b3d394849cc16320f6ee3334d9f9491b6c7c3c54a22c39",
-    "experiments/cupgraph_graspcritic_v2/evaluate.py": "0710314e8478d34289ecf55efc4322304ab59e57d8c7454e87a54ab48409ff33",
-    "experiments/cupgraph_graspcritic_v2/analyze.py": "82cdb1b0074ab23760d414e518010ead53f7b32e614e62c150c89e4734256f2c",
-    "experiments/cupgraph_graspcritic_v2/export.py": "3a2a58d1521dc402adb2d86a20013e7374cbd84f0b5256d3dbb57d448319444c",
-    "experiments/cupgraph_graspcritic_v2/README.md": "111ce21454052a7006432b16b4485c0631d798d6b90b767a70d496feff9b05a6",
-    "experiments/cupgraph_graspcritic_v2/inference.py": "f6ea00cb7cea1e652228300c26bc39b3e10c776c6b032292f2605b70a9f6ddfb",
-    "experiments/cupgraph_graspcritic_v2/selector_source.py": "d122345783327531c54babbc99af03ded5bf71df2e828ab0058f2e280804356e"
+  "model": "cupgraph_grasp_reach",
+  "branch": "codex/cupgraph-final",
+  "previous_commit": "5546db2ea0e3c138ccf5887aa6104c3ba7c1f44a",
+  "val": {
+    "successes": 530,
+    "requests": 546,
+    "new_successes": 5,
+    "regressions": 0
   },
-  "notebook_sha256": "aba141d2061a08dd44c3f7c7ec8ff9cdb4e19123c81b57774c608637d68855f6",
-  "original_remote_v1_notebook_sha256": "5bd5dd768ccf616af9d60d53454df8c956429d8a8a70bf81332963fd79ad91e7",
-  "notebook_controls": [
-    "MAX_LEVEL = 1",
-    "RUN_BASE_TRAINING = False",
-    "RUN_CRITIC_TRAINING = False",
-    "RUN_PREDICTION_EVALUATION = True",
-    "RUN_ROBOT_EVALUATION = True"
-  ],
-  "existing_lfs_weights_reused": {
-    "weights/cupgraph_convnext_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:fc1151d0d411c4ee51edd7af95a456cf30db7d8ae8d117048e2a65c319812a2a\nsize 113480283\n",
-    "weights/baseline.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:e52ecc0f2ff0497d37759336b148cf2040058d137abb2d2c4e7055a9e072ce03\nsize 552269\n",
-    "weights/improved_bev_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:c123599297c3c191c3d607d62c119d3f54714274bd0bc017fcf097f11d9b9510\nsize 3955857\n",
-    "weights/pretrained/convnext_tiny_imagenet1k_v1.pth": "version https://git-lfs.github.com/spec/v1\noid sha256:983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d\nsize 114419221\n"
+  "model_files_sha256": {
+    "baseline.ipynb": "54c8b1fa3e931a0694be5c3ef8c7e8dbd2a722ff39661d76ec84ca7bd3d1678e",
+    "improved.ipynb": "24dad107018fa2a053b39650befb610cf6ef116a664e7192c8091aab5a0e4468",
+    "submission.json": "ff9b095d3d6782417e252c280260a15022966f76ad1fd0945a38c48ba9be893d",
+    "requirements.txt": "462d05f64acb912dac99fb3a050812d25ec6af7d31c7f3670a3854c40e2cec2a",
+    "weights/baseline.pth": "e52ecc0f2ff0497d37759336b148cf2040058d137abb2d2c4e7055a9e072ce03",
+    "weights/cupgraph_clip_top_graspcritic.pth": "fe3fee9d3fa5d23ebba22ea8e2cfddb596c515f18bc8a724505c538299a86a99",
+    "weights/cupgraph_clip_top_policy.json": "dbb0773b2f8d03954d5c42d76bcbdd0323117ca427fc3a144e3f66df8fc927b6",
+    "weights/cupgraph_clip_vit_b32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "weights/mobile_sam.pt": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+    "weights/reach_ranker.pth": "d515b8f4bb72f5384b822b06f3d809d410a4d70402092590a30c10fc8c9e5f2a"
   },
-  "authoritative_source_modified": false,
-  "publication_date_kst": "2026-11-30"
+  "source_sha256": {
+    "experiments/cupgraph_grasp_reach/README.md": "01fe310f27c6d912cae310144834f0a36bb5da92830117114c5c85835935b47a",
+    "experiments/cupgraph_grasp_reach/activate.py": "cc56156d6ae0cf5f86849333afff1fd75455ec462cf80ea4d26ef95206b56235",
+    "experiments/cupgraph_grasp_reach/arm_probe.py": "3ccf6928c198b950f0f9723c76d267881fafa5b5963436f6611f0518d8a91f5d",
+    "experiments/cupgraph_grasp_reach/collect.py": "6551ebe1219a7fe4ea463548c4b39852c731af6815c1bc3a40f7a6718aafb390",
+    "experiments/cupgraph_grasp_reach/config.json": "46a37a9f9e77d55408cf53bb1681b11af5f677b18de092f12fde19bb459c4fc9",
+    "experiments/cupgraph_grasp_reach/evaluate.py": "62771bb9738ea8ae34d09f6f9c469ccb9dc17132e77c941fa0fac7f8295ecc32",
+    "experiments/cupgraph_grasp_reach/geometry.py": "22ea65b9720e94ec09666b394b9600979044c706c851502dca3f7c6df2880afb",
+    "experiments/cupgraph_grasp_reach/inference.py": "b95efee2444c3d4aaea83561b16e87906ce0326c0f06303283718139b0460dd9",
+    "experiments/cupgraph_grasp_reach/render_visuals.py": "d8fdded2a0095d989932356ec0c48ed491487f66c0312dd87a8270ae30b8ba9c",
+    "experiments/cupgraph_grasp_reach/train.py": "e4dd043e1e621cab767cd0f3b8cbc2d762dc787ce0ad4d30a5466af421bbe4c4",
+    "experiments/cupgraph_clip_graspcritic/inference.py": "6c75fe4e454efe962c82062d482636295a13813812cd88e2545a2e86eae16abc",
+    "experiments/cupgraph_clip_graspcritic/activate.py": "3ceafbb00ae143d2abcbe0b3c2a94bd869006466256095f34b697c78c4acb55b",
+    "experiments/cupgraph_clip_graspcritic/config.json": "ea3e738167f3b4850d43822de738198e11940a5ce9b205d8c0f1a912a8d439ad",
+    "experiments/cupgraph_foundation/inference.py": "c02ba23f3821cdeb53e54d2b794647f4b2f0b4159ad9c4f297934d5dca139265",
+    "experiments/cupgraph_foundation/assets.json": "ea32bb60a4732e6cb620d133f19434446397bffa7b6b688d1a71716c82899f77",
+    "experiments/cupgraph_foundation/config.json": "6b020e84bf8906ab348f01620b45eab9a01d9b7d9b26283be6663451ad290fc4",
+    "experiments/cupgraph_sam_depth/inference.py": "f34f92274e277edd2b8205df6d6aa91d93408adee6594ca932fe09a42b98c735",
+    "experiments/cupgraph_sam_depth/config.json": "4290a47860732c4614df924f49cd01e178f95f04ee31a318ee4ccd1874513453",
+    "experiments/cupgraph_grasp_contact/inference.py": "bba74bd1ee3b5418e693c5f1d94a0072c91f53638250b68124ba4ed9725cc0ca",
+    "experiments/cupgraph_grasp_contact/label_train.py": "86ae8cb2a886ded66b339c536a2627a4389e4263232e27b370fc8ac03be47120",
+    "experiments/cupgraph_grasp_contact/train.py": "c919dde5c85fb9162adb263fb83af4b8af6704e40a9e80ad4743678539247cf4",
+    "experiments/cupgraph_grasp_contact/evaluate.py": "864b58617497083c31832e08225758ed0aa4c5d609a6438a47a0d1374d208bb1",
+    "experiments/cupgraph_grasp_v4/inference.py": "d41fc36a357f5e7e3e01052dace314f9348613de831909d51f8731199a1b531f",
+    "experiments/cupgraph_graspcritic_v2/inference.py": "f6ea00cb7cea1e652228300c26bc39b3e10c776c6b032292f2605b70a9f6ddfb"
+  },
+  "result": "results/final/comparison.json",
+  "sam_comparison_count": 24,
+  "visualization_manifest": "results/final/visuals/visualization_manifest.json"
 }
