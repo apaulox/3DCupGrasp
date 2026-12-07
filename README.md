@@ -11,6 +11,8 @@
 
 개선된 5건은 같은 물리적 배치의 요청이고, 모두 SAM이 추가한 손잡이 픽셀을 써서 컵을 1.4초 유지했습니다. 전체에서 집기점이 바뀐 요청은 46건이며, 그중 24건은 SAM 후보가 최종 선택됐습니다. [요청별 비교 결과](results/final/comparison.json) · [학습 요약](results/final/training_summary.json)
 
+[최종 프로젝트 보고서 (PDF)](reports/HyunwooChung-3DCupGrasp.pdf)
+
 ## 시각화
 
 ### 로봇 팔로 들어 올리기
